@@ -6541,3 +6541,1584 @@ deepfakes_faceswap
 FaceSwap is a tool that utilizes deep learning to recognize and swap faces in pictures and videos.
 
 ------------------------------------------------------------
+#493 | Page 20 | Aqua_Hoshino (rep: ?)
+None
+https://www.torrentbd.net/forums.php?action=viewpost&postid=781612
+
+https://github.com/corebunch/instatic  — The open-source alternative to Webflow, Framer and WordPress. Agentic self-hosted visual CMS outputting clean static pages. Users, roles, plugins, content, database, it's all there.
+https://github.com/earthtojake/text-to-cad  — A collection of agent skills for CAD, robotics and hardware design.
+https://github.com/different-ai/openwork  — The open-source alternative to Claude Cowork (powered by opencode).
+https://github.com/block/buzz  — A workspace where humans and agents build together, on a relay you own.
+
+-----------------------------------------------------------
+
+#494 | Page 20 | AmiHARAM (rep: ?)
+None
+https://www.torrentbd.net/forums.php?action=viewpost&postid=781926
+
+AI-For-Beginners
+Artificial Intelligence for Beginners - A Curriculum
+https://github.com/microsoft/ai-for-beginners
+
+-----------------------------------------------------------
+
+#495 | Page 20 | R4F3 (rep: ?)
+None
+https://www.torrentbd.net/forums.php?action=viewpost&postid=781959
+
+mpvRx
+
+https://github.com/Riteshp2001/mpvRx 
+
+The most Powerful, Efficient + Feature-packed media player fork you’ll find anywhere.
+
+Features
+add🎨 Theme & Visual System
+🖐️ Gesture System
+📺 HDR & Video Pipeline
+🔥 Thermal & Battery Management
+🧩 Anime4K & Upscaling
+💡 Ambient Mode
+📝 Subtitle System
+🎮 Player Controls
+📺 Google Cast
+🧭 Smart Orientation
+🔍 File Browser & Navigation
+🤖 AI Integration
+📜 Scripting & Editor
+⚙️ Utilities
+
+-----------------------------------------------------------
+
+#496 | Page 20 | KYO. (rep: ?)
+KYO. on 2026-08-03 10:07 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=781984
+
+Porda AI
+Realtime onDevice AI Project to maintian Modestey and Religious values.
+https://github.com/hijam-git/Porda-AI 
+
+Music Remover
+ Mute & Erase Haram Music from yt videos automatic, only a few seconds delay.
+https://github.com/hijam-git/haram-music-remover/
+
+-----------------------------------------------------------
+
+#497 | Page 20 | aynaabaj (rep: ?)
+None
+https://www.torrentbd.net/forums.php?action=viewpost&postid=782001
+
+BlueVein Forget about re-pairing Bluetooth devices. Dual-boot without the headache
+https://github.com/meowrch/BlueVein  You may have to Specify windows EFI partition (windows-linux duel boot)
+
+-----------------------------------------------------------
+
+#498 | Page 20 | sabbirahmad (rep: ?)
+None
+https://www.torrentbd.net/forums.php?action=viewpost&postid=783551
+
+Ghost Downloader 3
+
+The best Replacement of IDM, Personally i love this! 
+
+This is a fast, smart download tool for All OS. It lets you quickly save files, torrents, and high-quality videos from sites like YouTube. It runs quietly in the background without slowing down your device and includes a browser add-on for easy one-click downloads.
+
+https://github.com/XiaoYouChR/Ghost-Downloader-3
+
+-----------------------------------------------------------
+
+#499 | Page 20 | concierge (rep: ?)
+None
+https://www.torrentbd.net/forums.php?action=viewpost&postid=783606
+
+https://github.com/wastaken7/Upload-Assistant 
+
+
+A fork of Audionut’s Upload-Assistant with additional features.
+
+-----------------------------------------------------------
+
+#500 | Page 20 | R4F3 (rep: ?)
+None
+https://www.torrentbd.net/forums.php?action=viewpost&postid=784267
+
+QMPlay2
+
+https://github.com/zaps166/QMPlay2 
+
+QMPlay2 is a video and audio player. It can play all formats supported by FFmpeg. It also supports Audio CD, raw files and chiptunes. It contains YouTube browser.
+
+-----------------------------------------------------------
+
+
+============================================================
+
+MISSING GITHUB REPOS FROM PAGES 1-20
+(These were in forum comments but not captured in source.txt)
+
+============================================================
+
+https://github.com/0xarchit/TeraboX-Downloader
+https://github.com/11me/light-session
+https://github.com/1372Slash/Zenith
+https://github.com/25huizengek1/ViTune
+https://github.com/A-EDev/Flow
+https://github.com/AKS-Labs/CloudGallery
+https://github.com/ActivityWatch/activitywatch
+https://github.com/Awesome-Windows/Awesome
+https://github.com/BYTEDz/PCLink
+https://github.com/BluePointLilac/ContextMenuManager
+https://github.com/C4illin/ConvertX
+https://github.com/CarrotRub/Fit-Launcher
+https://github.com/Curzyori/rm-bg
+https://github.com/DD3Boh/OuterTune
+https://github.com/DEAKSoftware/Synergy-Binaries
+https://github.com/DJDoubleD/refreezer
+https://github.com/Flow-Launcher/Flow.Launcher
+https://github.com/FlowNeuro/Flow-Desktop
+https://github.com/Fmstrat/winapps
+https://github.com/Helium314/HeliBoard
+https://github.com/HemantKArya/BloomeeTunes
+https://github.com/HmnDev-Tech/shevery
+https://github.com/Hopding/pdf-lib
+https://github.com/IamAshrafee/RarPassword_Cracker
+https://github.com/Infinite-Null/Melody
+https://github.com/IridiumIO/CompactGUI
+https://github.com/JosefNemec/Playnite
+https://github.com/KDE/kdeconnect-kde
+https://github.com/Klocman/Bulk-Crap-Uninstaller
+https://github.com/LGUG2Z/komorebi
+https://github.com/LeanBitLab/LeanType
+https://github.com/LinkSheet/LinkSheet
+https://github.com/Lucchetto/SuperImage
+https://github.com/M66B/FairEmail
+https://github.com/MadsLorentzen/ai-job-search
+https://github.com/Mahmud0808/ColorBlendr
+https://github.com/Mail-0/Zero
+https://github.com/Malopieds/InnerTune
+https://github.com/MorpheApp/morphe-manager
+https://github.com/Nekogram/Nekogram
+https://github.com/NeoApplications/Neo-Store
+https://github.com/NickvisionApps/Parabolic
+https://github.com/Pedro-Gregorio/TubeMod
+https://github.com/PranshulGG/WeatherMaster
+https://github.com/RamonUnch/AltSnap
+https://github.com/Raphire/Win11Debloat
+https://github.com/Recol/DLSS-Updater
+https://github.com/Runixe786/MD3-Windows
+https://github.com/ShareX/ShareX
+https://github.com/SurgeDM/Surge
+https://github.com/ThioJoe/F-Key-Sender
+https://github.com/UnigramDev/Unigram
+https://github.com/WilliamSchack/Spotify-Downloader
+https://github.com/XengShi/materialYouNewTab
+https://github.com/ZacharyL2/KeyEcho
+https://github.com/afkarxyz/SpotiFLAC
+https://github.com/autobrr/qui
+https://github.com/azahar-emu/azahar
+https://github.com/baidu/Unlimited-OCR
+https://github.com/bepass-org/oblivion
+https://github.com/bleachbit/bleachbit
+https://github.com/bpampuch/pdfmake
+https://github.com/bradsec/pdfmerge
+https://github.com/builtbybel/BloatyNosy
+https://github.com/builtbybel/CrapFixer
+https://github.com/carbon-app/carbon
+https://github.com/chidiwilliams/buzz
+https://github.com/darthdemono/UltimateRedist
+https://github.com/debauchee/barrier
+https://github.com/deniscerri/ytdlnis
+https://github.com/diamondburned/dissent
+https://github.com/dibbockb/Bangladesh-Unified-SIM-Codes
+https://github.com/dockur/windows
+https://github.com/erickutcher/httpdownloader
+https://github.com/eythaann/Seelen-UI
+https://github.com/f1shy-dev/distracted
+https://github.com/fastaddons/ScrollAnywhere
+https://github.com/futo-org/Grayjay.Desktop
+https://github.com/glanceapp/glance
+https://github.com/gokadzev/Musify
+https://github.com/h4h13/paisa-app
+https://github.com/harmonoid/harmonoid
+https://github.com/hexated/extensions-hexated
+https://github.com/hiaaryan/wora
+https://github.com/huynhsontung/Screenbox
+https://github.com/iMAboud/iMA-Menu
+https://github.com/input-leap/input-leap
+https://github.com/j-hc/revanced-magisk-module
+https://github.com/jayfunc/BetterLyrics
+https://github.com/jhelumcorp/gyawun
+https://github.com/justin025/onthespot
+https://github.com/karasevm/PrivateDNSAndroid
+https://github.com/lencx/noi
+https://github.com/librespeed/speedtest-cli
+https://github.com/marlboro-advance/mpvEx
+https://github.com/maxim-saplin/CrossPlatformDiskTest
+https://github.com/maxrave-dev/SimpMusic
+https://github.com/mhogomchungu/media-downloader
+https://github.com/mihonapp/mihon/releases/tag/v0.16.3
+https://github.com/mikeroyal
+https://github.com/mikeroyal/Windows-11-Guide
+https://github.com/mostafaalagamy/metrolist
+https://github.com/moudey/Shell
+https://github.com/msgbyte/cutia
+https://github.com/nadimkobeissi/mkbsd
+https://github.com/nuhil/bangladesh-geocode
+https://github.com/onuratakan/gpt-computer-assistant
+https://github.com/pacholoamit/pachtop
+https://github.com/pal1000/Realtek-UAD-generic
+https://github.com/paulpacifico/shutter-encoder
+https://github.com/pixop/video-compare
+https://github.com/pizi-0/flutter-scrcpygui
+https://github.com/pizi-0/flutter-scrcpygui-companion
+https://github.com/rainxchzed/Github-Store
+https://github.com/ramensoftware/windhawk
+https://github.com/rand-net/khan-dl
+https://github.com/readest/readest
+https://github.com/rebelonion/Dantotsu
+https://github.com/riyasy/FlyPhotos
+https://github.com/saikou-app/saikou
+https://github.com/schollz/croc
+https://github.com/spicetify
+https://github.com/srwi/EverythingToolbar
+https://github.com/std-microblock/nilesoft-shell
+https://github.com/streetwriters/notesnook
+https://github.com/techtanic/Discounted-Udemy-Course-Enroller
+https://github.com/teja2495/quick-search
+https://github.com/toasterofbread/spmp
+https://github.com/tonyantony300/alt-sendme
+https://github.com/tranxuanthang/lrcget
+https://github.com/undergroundwires/privacy.sexy
+https://github.com/vfsfitvnm/ViMusic
+https://github.com/vicinaehq/vicinae
+https://github.com/waydabber/BetterDisplay
+https://github.com/xanderfrangos/twinkle-tray
+https://github.com/yashgorana/chrome-debloat
+https://github.com/ycngmn/Nobook
+https://github.com/you-apps/VibeYou
+https://github.com/yuliskov/SmartTube
+https://github.com/zarzet/SpotiFLAC-Mobile
+#501 | Page 21 | AmiHARAM (rep: 8526)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=784407
+
+watermarks-remover
+https://github.com/guillaumemeyer/watermarks-remover 
+
+Yesterday, Anthropic announced that Claude's generated text would now have an invisible watermark. And less than a day later, open source developers have set up a project to remove it. The project is targeting hidden Unicode characters and metadata, as well as working on rewriting techniques to remove statistical watermarks.
+
+------------------------------------------------------------
+
+#502 | Page 21 | juicyTryHard (rep: 819)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=784624
+
+Real-time network diagnostics in your terminal. One command, zero config, instant visibility. 
+https://github.com/matthart1983/netwatch
+
+------------------------------------------------------------
+
+#503 | Page 21 | ratedrzihad (rep: 1821)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=784748
+
+IDM clone for linux. Bengal Download Manager with extension support. Binary, Appimage and Flatpak support.
+https://github.com/tazihad/bengal-download-manager
+
+------------------------------------------------------------
+
+#504 | Page 21 | A1B2C3 (rep: 878)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=785032
+
+APILayer Unified Suite
+A massive, community-maintained directory of free APIs.
+
+------------------------------------------------------------
+
+#505 | Page 21 | shahoriar98 (rep: 417)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=785761
+
+LocReminder
+
+Alarm that wakes you at the right place
+
+(My own project, sharing it here)
+
+Pick a location, an alarm will go off when you reach that location
+
+- Rings a real alarm on arrival, works even on silent
+- Can set a range, don't have to set exact location
+- No Google Play Services, runs on de-Googled phones
+- No ads, no tracking, no account, no server
+- OpenStreetMap for maps and search, MIT licensed
+- Every release scanned by VirusTotal, checksums published
+- Direct APK here, no store needed. Android 6.0+
+
+GitHub   Download APK   Privacy   Scans
+
+------------------------------------------------------------
+
+#506 | Page 21 | J0HA (rep: 473)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=786001
+
+Fastfetch
+
+A fast, feature-rich system information tool
+
+
+Fastfetch is a lightweight system information tool that displays useful details about your system directly in the terminal.
+
+* Shows OS, CPU, GPU, RAM, storage and more
+* Extremely fast and lightweight
+* Highly customizable
+
+GitHub  Installation  Documentation
+
+------------------------------------------------------------
+
+#507 | Page 21 | AneeK. (rep: 156)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=786008
+
+https://github.com/aonexyz/Useful-Batch-Files 
+(Windows) Collection of useful batch (.bat) scripts for automating common Windows tasks.
+
+https://github.com/aonexyz/IDM-LifeTime-Activation 
+(Windows) Simple utility for easy IDM activation management.
+
+------------------------------------------------------------
+
+#508 | Page 21 | godfrey101 (rep: 13481)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=786365
+
+InstallerClean 
+
+An open-source tool to safely clean up C:\Windows\Installer, the hidden Windows folder that quietly eats your disk space.
+
+https://github.com/no-faff/InstallerClean
+
+------------------------------------------------------------
+
+#509 | Page 21 | sakib82 (rep: 578)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=786367
+
+Nodus Research
+Open-source research workspace for connecting sources, evidence, notes and ideas. Built for academic research with Zotero integration. Available on MacOS, Windows and Linux.
+https://github.com/Drakonis96/nodus
+
+------------------------------------------------------------
+
+#510 | Page 21 | AmiHARAM (rep: 8526)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=788217
+
+Tracky Mouse is a desktop application providing hands-free universal computer access.
+https://github.com/1j01/tracky-mouse 
+https://trackymouse.js.org/
+
+------------------------------------------------------------
+
+#511 | Page 21 | Rezaul.Rabbi (rep: 931)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=788289
+
+The agent that grows with you
+https://github.com/nousresearch/hermes-agent 
+
+The self-improving AI agent built by Nous Research. 
+It's the only agent with a built-in learning loop — it creates skills from experience, improves them during use, nudges itself to persist knowledge, searches its own past conversations, and builds a deepening model of who you are across sessions.
+
+------------------------------------------------------------
+
+#512 | Page 21 | Rezaul.Rabbi (rep: 931)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=788290
+
+Never stop coding. Free MIT AI gateway: 
+https://github.com/diegosouzapw/OmniRoute  
+
+
+one endpoint, 352 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. 
+Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 550+ contributors
+
+------------------------------------------------------------
+
+#513 | Page 21 | minjarulislam (rep: 292)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=788841
+
+https://github.com/westpoint-io/mimik 
+
+🪄 A browser extension that captures your workflow as you click and turns it into a step-by-step guide with annotated screenshots 
+
+https://private-user-images.githubusercontent.com/70501251/639129951-968d2518-c561-4d68-92a6-3d5f569fe38a.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3ODg1MDMyNzksIm5iZiI6MTc4ODUwMjk3OSwicGF0aCI6Ii83MDUwMTI1MS82MzkxMjk5NTEtOTY4ZDI1MTgtYzU2MS00ZDY4LTkyYTYtM2Q1ZjU2OWZlMzhhLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA5MDQlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwOTA0VDA2MjI1OVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJlOTQzYzU4YTYyZWQzYTczOGM2NzVhNDA3NThkYmE0Yzg2NTk0YmUwNGMwZDJlZjYxNThkYzc5N2RhNWUxYjEmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.6jEq3hdHXfQRGTpxCi6WnIccyXeX0LUihs0Vi_99ISg
+
+------------------------------------------------------------
+
+#514 | Page 21 | Slightsmile (rep: 4982)
+Slightsmile on 2026-09-04 09:16 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=788937
+
+💎 GitHub Treasures — A Searchable Directory of Open-Source Gems
+
+I just turned the GitHub projects shared across this forum discussions into a searchable and categorized directory.
+
+Over time, members have shared a lot of useful GitHub repositories, developer tools, libraries, frameworks, and other open-source projects here. Many of those projects are really useful but can easily get buried in old forum topics.
+
+So I made GitHub Treasures to make them easier to find.
+
+https://github-treasure.vercel.app/ 
+
+The initial collection is based on projects shared and discussed by members of the TorrentBD community.
+
+The goal isn't to replace the forum — it's simply to make all those useful GitHub finds easier to discover without having to dig through old topics.
+
+⭐ Give a star at GitHub Repository:
+https://github.com/Slightsmile/github-treasure
+
+------------------------------------------------------------
+
+#515 | Page 21 | minjarulislam (rep: 292)
+minjarulislam on 2026-09-04 08:56 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=788939
+
+https://github.com/alienator88/Pearcleaner 
+
+A free, source-available and fair-code licensed mac app cleaner
+
+------------------------------------------------------------
+
+#516 | Page 21 | KYO. (rep: 1492)
+KYO. on 2026-09-05 12:05 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=788982
+
+DevTools
+Ultimate developers toolkit desktop app
+
+https://github.com/me-shaon/devtools 
+
+A Nice collection of bangladeshi opensource projects
+https://devhubbd.com/open-source
+
+------------------------------------------------------------
+
+#517 | Page 21 | VIBRANOX (rep: 516)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=789407
+
+https://github.com/fmhy/FMHY 
+FMHY, which stands for FreeMediaHeckYeah, is one of the largest community-driven, open-source directories of free online resources, tools, and platforms on the internet.
+
+------------------------------------------------------------
+
+#518 | Page 21 | PR0Gorib (rep: 996)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=789729
+
+Concat
+
+Concat is everything you use CapCut for — without the watermarks, paywalls, or subscriptions. A native Rust engine does the heavy lifting, a native interface does the editing, and it all runs on your machine: install it and start cutting, no account, no extra downloads, no setup.
+
+https://github.com/jub0t/Concat 
+
+
+✨ Features of Concat
+
+∙ Multi-track editing with several timelines per project.
+∙ Auto-captions run on-device via whisper.cpp, audio never leaves your machine.
+∙ Full cutting toolkit: split, trim, merge, transitions, speed control.
+∙ Local text-to-speech powered by sherpa-onnx and espeak-ng.
+∙ Automatic and custom background removal using person-mask cutouts.
+∙ Voice filters for cleaning up or reshaping recorded audio.
+∙ Reusable templates, build an edit once and apply it to future videos.
+∙ Titles and styled text built into the native Slint interface.
+Comparison with CapCut
+
+------------------------------------------------------------
+
+#519 | Page 21 | FalconStar (rep: 196)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=790203
+
+https://github.com/bilawalsidhu/gods-eye-view 
+
+
+A spy-satellite simulator in your browser — then you realize the sources are public and the data is real.
+Photorealistic 3D globe. Live aircraft, ships, satellites, earthquakes, traffic, and public cameras. Hands-free voice control powered by a realtime AI agent.
+
+------------------------------------------------------------
+
+#520 | Page 21 | ShahriarKhan (rep: 589)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=791095
+
+CompressO ~ Compress any video/image into a tiny size.
+
+https://github.com/codeforreal1/compressO
+
+------------------------------------------------------------
+
+#521 | Page 21 | RhymeAhnaf (rep: 190)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=791114
+
+A cute running cat animation on your Windows Taskbar
+Shows you the metrics you care about:
+CPU usage
+GPU usage
+Memory performance
+Machine temperature
+Storage capacity
+Network speed
+
+Demo:
+
+
+
+Thread: 
+https://github.com/runcat-dev/RunCat365
+
+------------------------------------------------------------
+
+#522 | Page 21 | NaeemBolchhi (rep: 6906)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=792272
+
+CONViKT wrote:Just The Browser
+https://github.com/corbindavenport/just-the-browser 
+
+Disclaimer: I made this.
+
+Better Brave Browser
+https://github.com/NaeemBolchhi/better-brave-browser 
+
+Opinionated policy changes to Brave Browser that debloat unnecessary 'features' and add essential add-ons.
+This is a fork of Chrome Debloat integrated with some policies from Just the Browser.
+
+This disables telemetry, but does not break sync with Brave servers. The attempt is to get a 'good' chromium browser you can rely on, now that even Edge is removing Manifest V2 support.
+
+Features:
+• Attempts to disable telemetry, usage reporting, and unnecessary network activity.
+• Removes unnecessary AI features, Brave services, and built-in bloatware.
+• Disables promotional content and unwanted browser features.
+• Reduces background activity and unnecessary resource usage.
+• Replaces the New Tab page with a cleaner experience through Tabliss (or Bonjourr).
+• Pre-configures essential add-ons:
+    ○ I still don't care about cookies (Forced)
+    ○ DuckDuckGo Search & Tracker Protection (Forced)
+    ○ Tabliss (Forced)
+    ○ Violentmonkey
+    ○ SponsorBlock for YouTube
+    ○ Picture-in-Picture for Videos
+• (*) Forced add-ons cannot be disabled or removed by the user. Non-enforced add-ons can be disabled but not removed.
+
+Run these in PowerShell (non-admin):
+(Linux and macOS also work. Check out the git repo to find instructions for those.)
+
+Install with Tabliss:
+Code:& ([scriptblock]::Create((irm https://naeembolchhi.github.io/better-brave-browser/win-auto/brave.ps1))) Install with Bonjourr:
+Code:& ([scriptblock]::Create((irm https://naeembolchhi.github.io/better-brave-browser/win-auto/brave.ps1)))  "dlnejlppicbjfcfcedcflplfjajinajd"Uninstall:
+Code:& ([scriptblock]::Create((irm https://naeembolchhi.github.io/better-brave-browser/win-auto/brave.ps1)))  "remove"Manual Actions:
+• Install YouTube Video Speeds++ from GitHub releases.
+• Hide footer on New Tab page.
+• Enable Containers from Settings > Content.
+
+------------------------------------------------------------
+
+#523 | Page 21 | Luminex (rep: 72)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=792755
+
+Appwrite
+
+https://github.com/appwrite/appwrite 
+
+The open-source cloud for agents and developers. Appwrite is an MCP and agent-first platform for building and scaling apps. Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in one place. 
+
+It's basically a BaaS (Backend as a Service)
+
+------------------------------------------------------------
+
+#524 | Page 21 | shahoriar98 (rep: 417)
+shahoriar98 on 2026-11-17 09:13 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=794455
+
+TapFeed
+Previously named Tapo-Viewer
+
+TapFeed is a free, open-source Windows app for TP-Link Tapo cameras. Watch them live, browse and download SD card recordings, and pan and tilt cameras that have a motor, all over your own network. No cloud, no install.
+
+Download TapFeed.exe  |  GitHub Repository
+
+Features:
+• Live view in HD or SD, with sound, full screen and screenshots
+• Pan and tilt with saved positions, on cameras with a motor
+• SD card calendar that marks days with recordings
+• Download recordings, with progress and cancel
+• Plain-language error messages with what to try
+• Saved passwords kept in Windows Credential Manager
+• One 62 MB file, nothing to install
+• Translatable: all text lives in one JSON file per language
+
+Project Details
+
+Disclaimer: Made by me.
+
+------------------------------------------------------------
+
+#525 | Page 21 | shihabarman (rep: 290)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=794457
+
+Localized Real Time Voice Changer with AI voice model.
+https://github.com/w-okada/voice-changer
+
+------------------------------------------------------------
+
+#526 | Page 22 | FallenRosemary (rep: 491)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=794846
+
+Gyotaku is a fast, fully offline desktop tool (for Linux, macOS, and Windows) that monitors your screenshot folders and uses local OCR to make all your screenshots searchable by the text inside them.
+Github URL
+
+------------------------------------------------------------
+
+#527 | Page 22 | Slightsmile (rep: 4982)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=794997
+
+https://github.com/storytold 
+https://getartcraft.com/ 
+
+• PhotoCraft → Photoshop
+• VectorCraft → Illustrator
+• FilmCraft → Premiere Pro
+• LightCraft → Lightroom
+• PrintCraft → Acrobat
+• EffectCraft → After Effects
+• DesignCraft → InDesign
+
+------------------------------------------------------------
+
+#528 | Page 22 | p1igeon (rep: 9332)
+p1igeon on 2026-10-11 12:43 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795380
+
+Bypass pahe links userscript
+
+https://greasyfork.org/en/scripts/593212-pahe-auto-continue-links 
+
+The best feature of this userscript is instant bypass cache. Read description to learn more
+
+GitHub
+
+------------------------------------------------------------
+
+#529 | Page 22 | AmiHARAM (rep: 8526)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795593
+
+Reverse Engineer Anything. Find out how software works.
+https://github.com/morluto/rea 
+
+REA gives your agent the tools to inspect a program and explain what it does.
+
+------------------------------------------------------------
+
+#530 | Page 22 | R4F3 (rep: 1610)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795623
+
+Titanium
+
+https://github.com/jqssun/android-titanium-browser 
+
+A secure and fully open-source, Chromium-based web browser with support for extensions, based on Vanadium by GrapheneOS.
+
+------------------------------------------------------------
+
+#531 | Page 22 | TheMustakim (rep: 171)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795640
+
+TeleDrive
+
+GitHub Repository
+
+
+
+Turn your private Telegram channel into a personal cloud drive!
+
+☁️ Cloud Storage • 🔄 Automatic Backup • 🔐 Optional E2E Encryption
+
+📂 Built-in File Manager & Media Player
+
+📱 Android | Windows | Linux | macOS
+
+Free • Open Source • Easy File Management
+
+------------------------------------------------------------
+
+#532 | Page 22 | Re.Yuri (rep: 5791)
+Re.Yuri on 2026-10-13 06:49 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795720
+
+ClintGecko
+
+https://github.com/jhaiian/ClintGecko 
+
+
+
+Clint Gecko is an open-source Firefox-based browser with a built-in ADM (Advanced Download Manager) and Media Capture. The goal of Clint Gecko is to be your ultimate all-in-one browser while remaining pleasant to use and highly customizable. With every update, Clint Gecko continues to get closer to that goal.
+
+The Jhaiian ecosystem offers up to 500 possible theme combinations, allowing you to personalize your browsing experience to your liking.
+
+Privacy is also a priority. Clint Gecko is configured to opt out of GeckoView and Mozilla telemetry, preventing telemetry data from being sent to Mozilla through those services. Clint itself doesn't collect your personal data because it has no backend, analytics, or data collection servers. Everything is designed to work directly on your device
+
+------------------------------------------------------------
+
+#533 | Page 22 | ShaiTaN (rep: 2377)
+ShaiTaN on 2026-10-13 10:23 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795820
+
+This is my creation.. hope you will show some love (stars)
+
+⚡ TASKMAN ULTIMATE
+
+TaskMan Ultimate is an ultra-high-performance Windows desktop task manager, security forensics suite, 
+and real-time hardware telemetry dashboard designed for enthusiasts, system administrators, and power 
+users. Built entirely with Flutter Desktop and zero-overhead native Win32 C-FFI bindings.
+
+Link: https://github.com/sakfi/TaskMan-Ultimate
+
+------------------------------------------------------------
+
+#534 | Page 22 | ShahriarKhan (rep: 589)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795963
+
+GenOffice ~ The world's first full-featured open-source AI Office suite.
+
+https://github.com/genspark-ai/genoffice/
+
+------------------------------------------------------------
+
+#535 | Page 22 | Sumbul (rep: 2384)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=795975
+
+Sonora 
+A native music streaming client, built with Rust and GPUI
+Stream from your favorite services and play local files - all in one native app.
+Github -> https://github.com/sonorahq/sonora
+
+------------------------------------------------------------
+
+#536 | Page 22 | Slightsmile (rep: 4982)
+Slightsmile on 2026-10-19 10:31 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=796692
+
+CleanYourTV
+A simple tool to clean up your TV experience.
+Explore a cleaner way to enjoy your favorite content.
+
+Live -> https://cleanyour.tv/ 
+GitHub -> https://github.com/Gathin23/cleanyourtv
+
+------------------------------------------------------------
+
+#537 | Page 22 | zhSHADOW (rep: 65)
+zhSHADOW on 2026-10-20 11:33 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=796739
+
+Droidspaces-OSS - A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
+website - https://www.droidspaces.org/ 
+github - https://github.com/ravindu644/Droidspaces-OSS 
+image - https://github.com/ravindu644/Droidspaces-OSS/blob/main/Documentation/resources/readme/hero.png 
+
+
+I run two Linux containers: a headless setup for a Docker-based Matrix server and an XFCE desktop environment. Performance is near-native. Note that Droidspaces requires specific kernel options, so you must either compile a custom kernel or find a pre-compiled, Droidspaces-enabled kernel in your device's Telegram group.
+
+------------------------------------------------------------
+
+#538 | Page 22 | Armstain (rep: 59)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=796760
+
+NetLens — Inspect Website API Calls Without DevTools
+
+See your page's API calls, payloads, responses, and headers directly in the side panel. No DevTools, no debugger banner, and even load-time requests are captured retroactively.
+
+GitHub: https://github.com/Armstain/NetLens 
+
+1. Request History
+Browse captured network requests in one place.
+
+
+2. Failed Requests
+Quickly identify failed API calls and troubleshoot errors.
+
+
+3. Decoded Responses
+Inspect decoded response data and understand what the API returns.
+
+
+4. Reveal API Source
+Trace a selected data item back to its originating API request.
+
+
+5. Request Inspector
+Examine request details, headers, payloads, and responses.
+
+
+6. Replay Requests
+Review and replay captured requests when debugging API behavior.
+
+
+7. Filter Requests
+Filter network activity to find relevant requests faster.
+
+
+Features at a glance
+- Captures API/network activity in a browser side panel
+- Inspects request and response payloads and headers
+- Captures load-time requests retroactively
+- Filters requests and highlights failures
+- Decodes response data for easier inspection
+- Reveals the API source of selected data
+- No need to keep DevTools open
+
+------------------------------------------------------------
+
+#539 | Page 22 | shihabarman (rep: 290)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=796857
+
+KBMK is a real-time, on-screen translation tool designed to dissolve the boundaries of geography and culture, so people can connect with complete authenticity. KBMK translates your words as you type, in any app, the moment you finish them.
+
+https://github.com/k3ypissr/KBMK
+
+------------------------------------------------------------
+
+#540 | Page 22 | NubZ (rep: 442)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=796979
+
+BitChord
+A modern YouTube music client with clean aesthetics inspired from Apple Music
+
+GitHub → https://github.com/kushagrasinghx/BitChord
+
+------------------------------------------------------------
+
+#541 | Page 22 | Rezaul.Rabbi (rep: 931)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=796980
+
+https://github.com/stablyai/orca  
+Orca is the place for working with a fleet of agents (e.g. Grok Bot, Claude Code). Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.
+
+https://github.com/openchamber/openchamber 
+Agentic Development Environment based on OpenCode AI agent
+
+------------------------------------------------------------
+
+#542 | Page 22 | MHTvirus (rep: 2666)
+MHTvirus on 2026-10-22 04:11 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=797038
+
+https://github.com/radek-sprta/awesome-game-remakes 
+List of old classic games fan remakes (for example bloodbourne windows, OpenNFS (NFS first 6 games remake for PC), metroid for android and PC etc)
+
+https://github.com/tgeorgiadis/quiver-launcher 
+A launcher to download, install and easily play recomp, decomp and pc ports of the console games natively on PC with PC advantages like higher fps, upscaling and mods. Some of them may ask for roms or legal copy of the game but you can easily get them from here https://vimm.net/
+
+------------------------------------------------------------
+
+#543 | Page 22 | Re.Yuri (rep: 5791)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=797091
+
+https://github.com/kushagrasinghx/BitChord#features
+
+------------------------------------------------------------
+
+#544 | Page 22 | Mr.ANARCHY (rep: 1494)
+Mr.ANARCHY on 2026-10-22 05:27 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=797102
+
+Re.Yuri wrote:https://github.com/kushagrasinghx/BitChord#features 
+https://i.ibb.co.com/MyjZfwVC/Screenshot-2026-10-22-15-41-46-28-e4424258c8b8649f6e67d283a50a2cbc.jpg Please use search before posting to avoid Duplicates. This was already posted Here.
+
+------------------------------------------------------------
+
+#545 | Page 22 | FallenRosemary (rep: 491)
+FallenRosemary on 2026-10-24 09:03 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=797465
+
+HatchZip
+ Extract huge archives in place. The archive shrinks as your files hatch,
+so you only need free space for the output, not for the output and the archive.
+
+
+
+Github Link
+
+------------------------------------------------------------
+
+#546 | Page 22 | ssfshadhin (rep: 621)
+ssfshadhin on 2026-11-03 12:23 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=797504
+
+InkCast: draw on your Windows screen from an iPad or Android tablet
+
+InkCast is a free, open-source screen annotation tool that turns your iPad or Android tablet into a wireless drawing pad for your Windows PC. Write, highlight, draw arrows and point with a laser on top of anything on your screen (slides, code, browser, PDFs, videos) using an Apple Pencil, Samsung S Pen, any stylus, or just your finger.
+
+No tablet app to install. No subscription. No account.
+link : https://github.com/ssfshad/inkcast
+
+------------------------------------------------------------
+
+#547 | Page 22 | PRiME. (rep: 2867)
+PRiME. on 2026-10-28 12:28 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=797658
+
+Just found this great GitHub project called Awesome Downloader.
+It's basically a free, open-source alternative to IDM built through reverse-engineering.
+
+Just a heads-up: It's still in early preview. The Windows installer is unsigned so you might get a SmartScreen warning, and since it's not on the Chrome Web Store yet, you have to load the browser extension manually via developer mode. Also, it doesn't support DRM-protected videos.
+
+Still, it's super promising if you're tired of dealing with IDM trial resets or shady cracks.
+
+ Click to enlarge image  Click to enlarge image
+
+• Got another one named Ghost Downloader.
+
+------------------------------------------------------------
+
+#548 | Page 22 | NimdA (rep: 1300)
+NimdA on 2026-10-26 01:56 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=797659
+
+Frameprint -Turn your Letterboxd & IMDb history into movie stats 🎬
+
+A free, open-source website that turns your movie watch history into an interactive dashboard. Explore your most-watched actors and directors, favorite genres, viewing habits, personalized recommendations, and Spotify Wrapped-style movie recaps.
+
+No account needed, and your personal watch history stays on your device.
+
+Github: https://github.com/Nimda6720/frameprint
+
+------------------------------------------------------------
+
+#549 | Page 22 | BraX (rep: 22356)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=798615
+
+Trackhop - Open-source Android app that syncs playlists between Spotify, Apple Music, YouTube Music, Amazon Music, TIDAL, Deezer, Navidrome/Subsonic, Jellyfin and Plex. Scheduled syncs, easy review of tracks not found, versioned backups. No Trackhop account or server: everything stays on your phone. Free to use. No limits.
+
+-- https://xlollx.github.io/Trackhop/
+
+------------------------------------------------------------
+
+#550 | Page 22 | fnboi (rep: 273)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=798690
+
+ssfshadhin wrote:https://i.ibb.co.com/m58HSYM0/Ink-Cast-post-banner.jpg 
+
+InkCast: draw on your Windows screen from an iPad or Android tablet
+
+InkCast is a free, open-source screen annotation tool that turns your iPad or Android tablet into a wireless drawing pad for your Windows PC. Write, highlight, draw arrows and point with a laser on ...link? cant find it vai
+
+------------------------------------------------------------
+
+#551 | Page 23 | salman2024 (rep: 146)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=798692
+
+NectarLink
+Your Android phone and your PC, working as one.
+Notifications, messages, calls, clipboard, files, photos, screen mirroring and phone apps in windows, between Android and Windows 10 (2004+) or 11.
+Free and open source. Local-first, end-to-end encrypted, no account and no cloud.
+
+Here's what you can do with it:
+
+- Receive phone notifications on your PC and reply to messages.
+- View SMS, MMS, and chats from supported messaging apps in one inbox.
+- Make and manage phone calls from your computer.
+- Copy and paste between your phone and PC.
+- Transfer files and folders in both directions.
+- Browse your phone's photos directly from your PC.
+- Mirror your phone's screen and control it using your mouse and keyboard.
+- Run Android apps in their own windows on your PC.
+- Use your phone as a webcam for meetings or streaming.
+- Even use your phone as a remote control, keyboard, or mouse for your PC.
+
+
+Github Link - https://github.com/thtbee/nectarlink
+
+------------------------------------------------------------
+
+#552 | Page 23 | ssfshadhin (rep: 621)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=798731
+
+fnboi wrote:link? cant find it vaihttps://github.com/ssfshad/inkcast 
+
+forgot to paste the link
+
+------------------------------------------------------------
+
+#553 | Page 23 | AHN4F (rep: 238)
+AHN4F on 2026-11-04 01:27 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=798930
+
+Live-WPM
+A live typing speedometer for Windows.
+See how fast you type while you type: in any app, with no setup, and without recording a single key.
+
+Features
+-Live speedometer A small dial floats over your screen and shows your speed as you type, in any app.
+-Shows up only when youtype The dial fades in when you start typing and fades out about 4 seconds after you stop.
+-Best-run records Keeps your peak speed, along with the accuracy and word count of that run.
+-Daily graphs Every typing run is plotted across the day, so you can see when you type fastest.
+-History One row per day with peak speed, average speed and word count. You can delete any day.
+-Ignores games Key presses are skipped while a full-screen app is in front, and runs full of held-down keys are thrown out.
+-Ignores shortcuts Ctrl, Alt and Win shortcuts and key auto-repeat are never counted.
+-One switch to stop Turn tracking off from the tray and the app ignores your keyboard completely.
+-Light One ~100 KB exe. No installer, no runtime to download, and next to no CPU while idle.
+-Sharp on any display Per-monitor DPI support keeps text crisp at 100%, 150%, 200% and on mixed-scale setups.
+-Self-updating Checks once a day for a new version and updates when you say so.
+
+GitHub Link - https://github.com/tasin-py/Live-WPM/ 
+Author - T4S1N
+
+------------------------------------------------------------
+
+#554 | Page 23 | RobinMillford (rep: 262)
+RobinMillford on 2026-11-05 10:31 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799046
+
+🚀 Introducing Flitnix – Fast, Private & Offline File Transfers!
+
+Tired of slow file transfers, cloud uploads, or installing apps just to move files between your phone and PC?
+
+Meet Flitnix v2.5 – an open-source, cross-platform file transfer application that lets you transfer files directly between your desktop and smartphone over your local Wi-Fi.
+
+Why Flitnix?
+- ⚡ Fast, direct local-network transfers – no cloud relays.
+- 📱 No mobile app required – just scan a QR code and use your browser.
+- 🔄 Resumable transfers – continue interrupted transfers without starting over.
+- 🔒 Privacy-focused – no accounts, tracking, or external cloud services.
+- 👥 Guest Drop Box – collect files from multiple devices using one QR code.
+- 🖥️ Supports Linux and Windows, with macOS support in progress.
+
+I'm actively developing Flitnix and would love to have people try it, explore its features, and share feedback.
+
+🔗 GitHub: https://github.com/RobinMillford/flitnix 
+
+
+Your feedback, suggestions, and contributions are welcome! 🙌
+
+------------------------------------------------------------
+
+#555 | Page 23 | BraX (rep: 22356)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799142
+
+LastWave is a modern native Android music client powered by the global YouTube Music catalog, designed for listeners who want intelligent recommendations, kinetic visuals, and seamless music tracking.
+
+Built with Material 3 Expressive, LastWave combines effortless ad-free streaming, an AI-powered smart playlist generator, real-time synchronized karaoke lyrics, and a built-in Last.fm scrobbler that watches your playback across your favorite music apps.
+
+
+
+Link 1 - https://github.com/Clash-Projects/LastWave-native  
+Link 2 - https://lastwave.app/
+
+------------------------------------------------------------
+
+#556 | Page 23 | juicyTryHard (rep: 819)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799330
+
+For the devs and vibers! This just might be the fastest native GUI framework available!! 
+
+
+ BUI:  Blender's GPU Accelerated UI, Decoupled from it's original codebase. Supports Rust, Python, JS, React, C & C++. Twice as good as GPUI
+
+
+
+
+
+Links: 
+
+https://github.com/ppmpreetham/BUI 
+https://bui.preetham.top
+
+------------------------------------------------------------
+
+#557 | Page 23 | rasidur (rep: 192)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799384
+
+WMKeyboard
+A privacy-first, offline Android keyboard with Avro phonetic support, word prediction, glide typing, and more
+
+------------------------------------------------------------
+
+#558 | Page 23 | AmiHARAM (rep: 8526)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799446
+
+Hunt down social media accounts by username across social networks
+The Sherlock Project
+https://github.com/sherlock-project/sherlock
+
+------------------------------------------------------------
+
+#559 | Page 23 | naafix (rep: 17)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799492
+
+Better Windows 11 context menu manager. A maintained fork of Nilesoft Shell.
+Link: https://github.com/Abdullah-Masood-05/Shell/releases
+
+------------------------------------------------------------
+
+#560 | Page 23 | MrShadowRIFAT (rep: 4030)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799502
+
+Introducing GitSync 
+
+Windows desktop application designed to eliminate the friction of Git workflows. It monitors your local project directories, debounces file changes, and automatically synchronizes commits and pushes to GitHub in the background.
+
+
+
+
+Click Here to Download
+
+------------------------------------------------------------
+
+#561 | Page 23 | juicyTryHard (rep: 819)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799584
+
+Downloads faster than IDM. Free, forever.
+Windows 10 and 11 · Linux (Ubuntu, Debian, Mint, Fedora, openSUSE, Arch and more) · macOS (Apple Silicon and Intel, experimental)
+86 languages · no ads, no trial, no sign-up
+
+https://github.com/anefzaoui/misterdownloadmanager/tree/main
+
+------------------------------------------------------------
+
+#562 | Page 23 | WarCriminalo.O (rep: 3713)
+WarCriminalo.O on 2026-11-10 01:14 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799785
+
+Obscura is an open-source, Rust-based browser built specifically for AI agents, web automation, and scraping. 
+
+It offers :
+ultra-low RAM usage (30MB), 
+fast page loading (85ms), 
+automatic blocking of 3,500+ trackers and ads, 
+and native rendering without Chromium.
+
+Its standout feature is dynamic fingerprint randomization, changing browser fingerprints every session to help avoid bot detection. It also supports MCP, screenshots, PDFs, and screencasts—all in a single lightweight binary, without Node.js or external dependencies.
+
+ Obscura
+
+------------------------------------------------------------
+
+#563 | Page 23 | AHN4F (rep: 238)
+AHN4F on 2026-11-10 07:44 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799825
+
+Tasin Shares
+Control your Google TV from your phone or computer over Wi-Fi.
+A remote, the live TV screen, app launching and file transfer, in any browser. Nothing to install on the phone.
+
+Overview
+Tasin Shares runs on the TV and serves a web page on your home network. Scan the QR code on the TV with a phone, or open the address in any browser. The TV shows a pairing code, you allow it on the TV, and that device becomes a full remote control.
+Everything stays on your local network: no account, no cloud service and no app store install on the controlling device.
+
+Features
+-Remote control D-pad, OK, back, home, power, input, volume, mute and media keys. Hold to repeat. Type text straight into the TV, and pop the remote out into its own small window.
+-Mouse A real cursor on the TV, driven from your phone: a trackpad (drag to move, tap twice to click, two fingers to scroll or right-click), Left and Right click keys, and a gyro mouse that moves the cursor as you move the phone.
+-Live TV screen Watch the TV's screen in the browser, and control it with your mouse and keyboard. Play the TV's sound on the TV, on your device, or on both.
+-Apps Every installed app as a banner shelf, with search. Open any app in one tap, switch to HDMI, AV or Live TV, and force stop an app with a right-click or a long press.
+-Files Browse the TV's storage, then upload (at BDIX speed), download, rename, delete or create folders, with drag and drop. Install an APK straight from the file list. A built-in FTP server is there for file managers.
+-Access control New devices need a code that you allow on the TV. One device controls the TV at a time. Owner devices sign in with the owner password, then reconnect without a code and can take over.
+-On the TV A home screen with the QR code, the address, the FTP login and who is in control. Help for casting a phone or PC screen to the TV. Starts with the TV.
+-Themes Ember, Ocean, Forest, Dark and Light, on the TV and per browser.
+-Updates Check for updates downloads the newest GitHub release and installs it on the TV.
+
+GitHub Link - https://github.com/tasin-py/Tasin-Shares 
+Author - T4S1N
+TV
+ 
+PC
+
+PHONE
+
+------------------------------------------------------------
+
+#564 | Page 23 | thats2cool (rep: 1904)
+thats2cool on 2026-11-23 08:30 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=799858
+
+mySpoti
+Spotify without ads on a free account. Your own Spotify account, playlists and Wrapped, in a native Android app that blocks the ads, with offline downloads through extensions you install.
+
+
+
+
+Edit Nov.23.2026 : Apparently, spotify has taken down the original repository for this project. They have moved to gitea (self-hosted github alternative), i have updated the link.
+
+------------------------------------------------------------
+
+#565 | Page 23 | Sumbul (rep: 2384)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=800005
+
+Filee 
+A free, open-source file converter you use by dragging. 
+
+
+
+Github -> https://github.com/KnifeLemon/Filee
+
+------------------------------------------------------------
+
+#566 | Page 23 | F.ahim (rep: 23)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=800071
+
+A Free light on your pc ram dns tool : 
+https://github.com/dev-fahim-code/DNS_Switcher_Tool 
+
+Also have some other tool check out and give feed back.
+
+------------------------------------------------------------
+
+#567 | Page 23 | thats2cool (rep: 1904)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=800103
+
+Prism
+Extension | Benchmark
+Crash-safe download manager written in Rust. Available for Windows, Mac and Linux
+
+------------------------------------------------------------
+
+#568 | Page 23 | MiAyon (rep: 79)
+MiAyon on 2026-11-13 07:53 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=800231
+
+A website which lists all the trending github repos and also in different categories. Updates every 2 days.
+
+site: https://starwire.foo/ 
+repo: https://github.com/boffti/starwire
+
+------------------------------------------------------------
+
+#569 | Page 23 | Syed41 (rep: 38)
+Syed41 on 2026-11-14 07:30 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=800457
+
+Canta – Uninstall Any Android App Without Root!
+Powered by Shizuku & Universal Debloat List. Debloat your Android device safely from the app or even directly from your browser!
+
+
+📌 Overview:
+Canta is an open-source Android debloater that lets you uninstall stubborn pre-installed system apps (bloatware) and user apps without needing root access. By integrating with the Universal Debloat List, it provides clear descriptions and safety recommendations for each package so you know what is safe to remove.
+
+✨ Key Features:
+ No Root Required: Works seamlessly using Shizuku (supports Wireless Debugging).
+ Safe Recommendations: Integrated with the Universal Debloat List to warn you before removing critical system apps.
+ Web Version Available: Don't want to install the app? Connect your phone via USB and debloat directly from a Chromium-based browser.
+ Reinstall Detection: Keeps track of previously uninstalled apps so you can easily restore them if needed.
+ Broad Compatibility: Supports Android 9.0+ (SDK 28+), including an Android 16 fork option.
+
+🚀 Quick How-To:
+ Install and activate Shizuku on your phone.
+ Download and install Canta from the GitHub releases.
+ Grant Shizuku permission, select the bloatware you want to remove, and hit the trash icon!
+
+Quote:⚠️ Disclaimer: Use at your own risk. While it doesn't cause permanent bricking, uninstalling critical system apps may lead to a bootloop (requiring a factory reset). Always check the built-in safety tags first.🔗 Links:
+ GitHub Repo: https://github.com/samolego/Canta 
+ Latest Releases: https://github.com/samolego/Canta/releases 
+ Web Version: https://samolego.github.io/Canta/
+
+------------------------------------------------------------
+
+#570 | Page 23 | PR0Gorib (rep: 996)
+PR0Gorib on 2026-11-23 10:41 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=800906
+
+optimizerDuck
+
+optimizerDuck is a free, open-source Windows optimization tool focused on performance, privacy, and simplicity.
+
+https://github.com/itsfatduck/optimizerDuck 
+
+
+Why optimize Windows instead of just upgrading your hardware?
+
+------------------------------------------------------------
+
+#571 | Page 23 | bishan322 (rep: 179)
+bishan322 on 2026-11-18 12:59 AM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=800943
+
+I built a news site for people who skip the news (like me) :3
+
+AJKER খবর KI? explains today's news from Bangladesh and the world in simple words, about 60 seconds per story. বাংলাতেও পড়া যায়!
+
+Why use it:
+• No long articles or jargon, just what happened and why it matters to you
+• Every story links to the original report (Daily Star, BBC, and more)
+• Free, no sign-up, no ads
+
+How to use it:
+• Open ajker-khobor-ki.vercel.app
+• Ride the rickshaw game to pick up today's 5 stories, or just tap "Open all five now"
+• Tap "Explain it simpler" if a story still feels hard
+• Tap বাংলা at the top to read everything in Bangla
+• Extra: a quiz every 6 hours and 10 new "Did you know?" facts every day
+
+Mobile app:
+• Android: download the app here (small file, under 1 MB). Open it after downloading and allow the install when your phone asks
+• iPhone: open the site in Safari, tap Share, then "Add to Home Screen"
+
+ github.com/bp9889/ajker-khobor-ki. Stars and ideas are welcome.
+
+It's my first version, so honest feedback helps a lot. What did you like, what felt off? If something breaks, a screenshot helps.
+
+(And please don't pour me 5 cups of cha. You'll see.)
+
+------------------------------------------------------------
+
+#572 | Page 23 | NubZ (rep: 442)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801002
+
+tuimessenger
+All your networks in one terminal app: WhatsApp, Telegram, Slack and Instagram.
+
+Github Link: https://github.com/whyyor/tuimessenger
+
+------------------------------------------------------------
+
+#573 | Page 23 | bishan322 (rep: 179)
+bishan322 on 2026-11-18 09:30 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801033
+
+Built a site that catches fake Daraz discounts (because "70% OFF" is usually a lie) :3
+
+Ashol দাম tells you if a Daraz discount is real. Paste a product link and it shows you the real price history, so you know before you pay. আসল দাম জানুন!
+
+Why use it:
+• Catches made up "old prices" and prices raised just before a sale like 11.11
+• Shows how the price changed over time, not just today's number
+• Delivery fees counted in, so you see what you actually pay
+• Free, no sign-up, no ads
+
+How to use it:
+• Open ashol-daam.vercel.app
+• Copy a product link from Daraz, paste it and press Check
+• Read the receipt: real deal or fake
+• Products you checked stay on the left, and their prices get rechecked twice a day
+• Tap "Set alert" and get a Telegram message when the price drops
+• Extra: products you already checked still open when you're offline
+
+Mobile app:
+• Android: download the app here (tiny file, under 100 KB). Open it after downloading and allow the install when your phone asks. Then share any product from the Daraz app straight to Ashol Dam to check it
+• iPhone: open the site in Safari, tap Share, then "Add to Home Screen"
+
+Code: the project is open source on GitHub. Stars are welcome, and so are bug reports in Issues.
+
+Honest feedback helps a lot.
+
+(And whatever you do, don't scratch the barcode on the receipt.)
+
+------------------------------------------------------------
+
+#574 | Page 23 | Rezaul.Rabbi (rep: 931)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801038
+
+https://github.com/milind-soni/OpenMausBot 
+
+Open-source Grok Bot alternative with a virtual machine that bots can use
+
+------------------------------------------------------------
+
+#575 | Page 23 | John_Reese (rep: 2174)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801049
+
+Open Source Wireless Device Battery Monitor by krisgfx9
+
+GitHub: https://github.com/krisgfx9/Wireless-Device-Battery-Monitor 
+
+ Click to enlarge image  Click to enlarge image
+
+------------------------------------------------------------
+
+#576 | Page 24 | NubZ (rep: 442)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801283
+
+ApkStart
+
+Android App Runner on Windows —— Make Android apps installed and used like Windows native software
+GitHub Link: https://github.com/RoutineMiku/apkstart
+
+------------------------------------------------------------
+
+#577 | Page 24 | NubZ (rep: 442)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801284
+
+QR Snip
+A fast, lightweight, privacy-focused WebExtension (Manifest V3) that scans any QR code visible on your screen or inside images, with built-in security screening and zero external network calls.
+
+ Click to enlarge image
+
+GitHub Link: https://github.com/isaacjoel06/qr-snip 
+
+Supported Browsers:
+addGoogle Chrome, Microsoft Edge, and Mozilla Firefox 140+.
+
+------------------------------------------------------------
+
+#578 | Page 24 | NubZ (rep: 442)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801381
+
+TetherFuseNet
+
+GitHub Link: https://github.com/pyamsoft/tetherfusenet 
+Share your Android device's Internet connection with other devices without needing Root.
+
+TetherFuseNet works by creating a Wi-Fi Direct legacy group and an HTTP proxy server. Other devices can connect to the broadcasted Wi-Fi network, and connect to the Internet by setting the proxy server settings to the server created by TetherFuseNet. You do not need a Hotspot data plan to use TetherFuseNet, but the app works best with "unlimited" data plans.
+
+------------------------------------------------------------
+
+#579 | Page 24 | NubZ (rep: 442)
+NubZ on 2026-11-22 05:26 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801594
+
+Spotifast
+
+Spotify, native and fast.
+
+A lightweight music app for Linux, macOS, and Windows.
+ One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.
+
+GitHub Link: https://github.com/crmne/spotifast 
+
+
+ Click to enlarge image
+
+------------------------------------------------------------
+
+#580 | Page 24 | bishan322 (rep: 179)
+bishan322 on 2026-11-22 06:12 PM
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801598
+
+Last week Ma sent me to buy half a kilo of alu. I took Tk 200 with me, fully ready to pay Tk 120 like a responsible adult. Then I asked koto mama 100 taka naki, then mama said "15 taka." I stood there for 5 seconds thinking wait what:).
+ Honest mama, clueless me. If he had said Tk 120, I would've paid and said thank you.
+
+So made a site where you don't get embarrass in front of any MAMA's out there. Again, ik a silly aah website but I believe someone out there need it
+
+THOKAR চান্স NAI shows today's Dhaka bazar prices for sobji, shak, fol ar moshla, so the mama can't overcharge you (thokar chance nai!). বাজারে যাওয়ার আগে একবার দেখে নিন।
+
+Why use it:
+• Usual price ranges for 70 items, with the date each price was checked
+• Alu, peyaj, rosun, ada, kacha morich, begun, shosha, lebu ar khejur update daily from TCB's Dhaka market report, with arrows showing if they went up or down since last week
+• Free, no signup, no ads
+
+How to use it:
+• Open thokar-chance-nai.vercel.app
+• Search any item in "Now চলছে" to see today's range
+• Back from the bazar? Use "Thokse naki?": enter what you bought and what you paid, and it stamps THOKAR CHANCE NAI or THOKSEN! You can share the result as a picture.
+• Add items to Amar list and it tells you the total and how much cash to carry. Send the list to ammu/abbu on WhatsApp in one tap
+• Extra: "Ajke shosta ki?" shows what got cheaper this month, a season calendar for every ritu, a bargaining game with Kashem bhai, and day/night mode
+
+Open source:
+Code: the project is open source on GitHub. Stars are welcome, and so are bug reports in Issues.
+
+Mobile app:
+• Android: download the app here (small file, under 1 MB). Open it after downloading and allow the install when your phone asks
+• iPhone: open the site in Safari, tap Share, then "Add to Home Screen"
+• Works without internet too: it shows the last prices it saved, handy inside a crowded bazar
+
+Honest feedback helps a lot. Are the prices close to what you see at your bazar? What felt off? If something breaks, a screenshot helps.
+
+(And if the mama still asks for too much, just say: "Eto na MAMA PLSS.")
+
+------------------------------------------------------------
+
+#581 | Page 24 | Hossain_Omar (rep: 2148)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801706
+
+VeXoR wrote:https://raw.githubusercontent.com/itsfatduck/optimizerDuck/master/.github/assets/optimizerDuck.png 
+
+optimizerDuck
+
+Free, open-source Windows optimization tool for performance, privacy, and simplicity.
+
+optimizerDuck is a free, open-source Windows optimization tool focused on performance, privacy, and simplicity.
+
+⭐ 13k ...this one already exist. Click here
+
+------------------------------------------------------------
+
+#582 | Page 24 | NubZ (rep: 442)
+null
+https://www.torrentbd.net/forums.php?action=viewpost&postid=801709
+
+NewTube
+
+SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.
+
+GitHub  Link: https://github.com/aleixrodriala/newtube 
+ Click to enlarge image
+
+------------------------------------------------------------
+
+
+============================================================
+
+MISSING GITHUB REPOS FROM PAGES 21-24
+(Repositories mentioned in pages 21-24 and not previously listed)
+
+============================================================
+
+https://github.com/Ahmadkhattak1/awesome-downloader
+https://github.com/FortoGraphy/prism-download-manager
+https://github.com/Mahmud0808/TeleDrive
+https://github.com/MrShadowRIFAT/GitSync/releases
+https://github.com/andradeatdev/auto-continue-shortlinks
+https://github.com/bp9889/Ashol-Daam
+https://github.com/bp9889/ajker-khobor-ki
+https://github.com/bp9889/thokar-chance-nai
+https://github.com/fastfetch-cli/fastfetch
+https://github.com/h4ckf0r0day/obscura
+https://github.com/wasi-master/wmkeyboard
+https://github.com/xevrion/gyotaku
+https://github.com/xevrion/hatchzip
+https://github.com/xlollx/Trackhop
+https://github.com/zaifears/TapFeed
+https://github.com/zaifears/TapFeed/releases/latest
+https://github.com/zaifears/locreminder
+https://github.com/zaifears/locreminder/releases/latest/download/app-release.apk
