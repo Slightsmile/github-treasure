@@ -7438,5 +7438,2543 @@
     "forks": null,
     "avatar": "https://avatars.githubusercontent.com/u/76897702?v=4",
     "author": "storytold"
+  },
+  {
+    "slug": "codecrafters-io-build-your-own-x",
+    "name": "codecrafters-io/build-your-own-x",
+    "description": "A curated collection of step-by-step tutorials that guide you through rebuilding your favorite technologies from scratch.",
+    "url": "https://github.com/codecrafters-io/build-your-own-x",
+    "category": "Learning",
+    "tags": [
+      "tutorials",
+      "programming",
+      "awesome-list"
+    ],
+    "language": "Markdown",
+    "stars": 570995,
+    "dateAdded": "2026-12-25",
+    "forks": 53212,
+    "avatar": "https://avatars.githubusercontent.com/u/58904235?v=4",
+    "author": "codecrafters-io"
+  },
+  {
+    "slug": "awesome-selfhosted-awesome-selfhosted",
+    "name": "awesome-selfhosted/awesome-selfhosted",
+    "description": "A curated list of free and open-source network services and web applications that can be hosted on your own servers.",
+    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+    "category": "Self Hosted",
+    "tags": [
+      "awesome-list",
+      "self-hosted",
+      "free-software"
+    ],
+    "language": null,
+    "stars": 349619,
+    "dateAdded": "2026-12-25",
+    "forks": 16268,
+    "avatar": "https://avatars.githubusercontent.com/u/24270415?v=4",
+    "author": "awesome-selfhosted"
+  },
+  {
+    "slug": "stablyai-orca",
+    "name": "stablyai/orca",
+    "description": "A workspace for running a fleet of coding agents like Claude Code and Grok Bot on your own subscription, across desktop, mobile and remote runtimes.",
+    "url": "https://github.com/stablyai/orca",
+    "category": "AI",
+    "tags": [
+      "ai-agents",
+      "orchestration",
+      "coding-agent"
+    ],
+    "language": "TypeScript",
+    "stars": 212490,
+    "dateAdded": "2026-12-25",
+    "forks": 13796,
+    "avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
+    "author": "stablyai"
+  },
+  {
+    "slug": "debpalash-voicestudio",
+    "name": "debpalash/VoiceStudio",
+    "description": "An open-source, fully local ElevenLabs alternative offering voice cloning, voice generation and speech synthesis.",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "category": "AI",
+    "tags": [
+      "voice-cloning",
+      "text-to-speech",
+      "local-ai"
+    ],
+    "language": "Python",
+    "stars": 135439,
+    "dateAdded": "2026-12-25",
+    "forks": 15179,
+    "avatar": "https://avatars.githubusercontent.com/u/4178343?v=4",
+    "author": "debpalash"
+  },
+  {
+    "slug": "fastapi-fastapi",
+    "name": "fastapi/fastapi",
+    "description": "A modern, high-performance Python web framework for building APIs with type hints and automatic docs.",
+    "url": "https://github.com/fastapi/fastapi",
+    "category": "Backend",
+    "tags": [
+      "python",
+      "api",
+      "web-framework"
+    ],
+    "language": "Python",
+    "stars": 105641,
+    "dateAdded": "2026-12-25",
+    "forks": 10362,
+    "avatar": "https://avatars.githubusercontent.com/u/156354296?v=4",
+    "author": "fastapi"
+  },
+  {
+    "slug": "gathin23-cleanyourtv",
+    "name": "Gathin23/cleanyourtv",
+    "description": "Debloat any Android or Google TV over Wi-Fi and replace the stock launcher with a clean Apple TV-style home screen.",
+    "url": "https://github.com/Gathin23/cleanyourtv",
+    "category": "Mobile",
+    "tags": [
+      "android-tv",
+      "debloat",
+      "google-tv"
+    ],
+    "language": "Python",
+    "stars": 66559,
+    "dateAdded": "2026-12-25",
+    "forks": 8882,
+    "avatar": "https://avatars.githubusercontent.com/u/94786511?v=4",
+    "author": "Gathin23"
+  },
+  {
+    "slug": "lukasz-madon-awesome-remote-job",
+    "name": "lukasz-madon/awesome-remote-job",
+    "description": "A curated list of awesome remote jobs and resources for people who want to work from anywhere.",
+    "url": "https://github.com/lukasz-madon/awesome-remote-job",
+    "category": "Learning",
+    "tags": [
+      "remote-work",
+      "jobs",
+      "awesome-list"
+    ],
+    "language": null,
+    "stars": 56641,
+    "dateAdded": "2026-12-25",
+    "forks": 5431,
+    "avatar": "https://avatars.githubusercontent.com/u/1547923?v=4",
+    "author": "lukasz-madon"
+  },
+  {
+    "slug": "lllyasviel-fooocus",
+    "name": "lllyasviel/Fooocus",
+    "description": "An image generation tool focused on prompting and generating images, with much of the Stable Diffusion complexity simplified away.",
+    "url": "https://github.com/lllyasviel/Fooocus",
+    "category": "AI",
+    "tags": [
+      "image-generation",
+      "stable-diffusion",
+      "local-ai"
+    ],
+    "language": "Python",
+    "stars": 54150,
+    "dateAdded": "2026-12-25",
+    "forks": 8557,
+    "avatar": "https://avatars.githubusercontent.com/u/19834515?v=4",
+    "author": "lllyasviel"
+  },
+  {
+    "slug": "iina-iina",
+    "name": "iina/iina",
+    "description": "The modern, native video player for macOS built with Swift and MPV.",
+    "url": "https://github.com/iina/iina",
+    "category": "Open Source",
+    "tags": [
+      "macos",
+      "video-player",
+      "media"
+    ],
+    "language": "Swift",
+    "stars": 47683,
+    "dateAdded": "2026-12-25",
+    "forks": 3048,
+    "avatar": "https://avatars.githubusercontent.com/u/35151645?v=4",
+    "author": "iina"
+  },
+  {
+    "slug": "gitsquared-edex-ui",
+    "name": "GitSquared/edex-ui",
+    "description": "A cross-platform, customizable science-fiction terminal emulator with advanced system monitoring built in.",
+    "url": "https://github.com/GitSquared/edex-ui",
+    "category": "Open Source",
+    "tags": [
+      "terminal",
+      "monitoring",
+      "desktop"
+    ],
+    "language": "JavaScript",
+    "stars": 45019,
+    "dateAdded": "2026-12-25",
+    "forks": 3239,
+    "avatar": "https://avatars.githubusercontent.com/u/24496417?v=4",
+    "author": "GitSquared"
+  },
+  {
+    "slug": "cjpais-handy",
+    "name": "cjpais/Handy",
+    "description": "A free, open-source speech-to-text app that transcribes your voice completely offline.",
+    "url": "https://github.com/cjpais/Handy",
+    "category": "Productivity",
+    "tags": [
+      "speech-to-text",
+      "dictation",
+      "local-ai"
+    ],
+    "language": "Rust",
+    "stars": 43823,
+    "dateAdded": "2026-12-25",
+    "forks": 4267,
+    "avatar": "https://avatars.githubusercontent.com/u/1559480?v=4",
+    "author": "cjpais"
+  },
+  {
+    "slug": "knifelemon-filee",
+    "name": "KnifeLemon/Filee",
+    "description": "A free, open-source file converter that handles 300+ formats offline with simple drag-and-drop.",
+    "url": "https://github.com/KnifeLemon/Filee",
+    "category": "Productivity",
+    "tags": [
+      "file-converter",
+      "offline",
+      "utility"
+    ],
+    "language": "C#",
+    "stars": 39294,
+    "dateAdded": "2026-12-25",
+    "forks": 2224,
+    "avatar": "https://avatars.githubusercontent.com/u/13937016?v=4",
+    "author": "KnifeLemon"
+  },
+  {
+    "slug": "block-buzz",
+    "name": "block/buzz",
+    "description": "A workspace where humans and AI agents build together on a relay you own.",
+    "url": "https://github.com/block/buzz",
+    "category": "AI",
+    "tags": [
+      "ai-agents",
+      "collaboration",
+      "self-hosted"
+    ],
+    "language": "Rust",
+    "stars": 38225,
+    "dateAdded": "2026-12-25",
+    "forks": 4979,
+    "avatar": "https://avatars.githubusercontent.com/u/185116535?v=4",
+    "author": "block"
+  },
+  {
+    "slug": "yuliskov-smarttube",
+    "name": "yuliskov/SmartTube",
+    "description": "An advanced YouTube client for Android TV that lets you browse media content with your own rules.",
+    "url": "https://github.com/yuliskov/SmartTube",
+    "category": "Mobile",
+    "tags": [
+      "android-tv",
+      "youtube",
+      "media"
+    ],
+    "language": "Java",
+    "stars": 37544,
+    "dateAdded": "2026-12-25",
+    "forks": 2451,
+    "avatar": "https://avatars.githubusercontent.com/u/5897464?v=4",
+    "author": "yuliskov"
+  },
+  {
+    "slug": "milind-soni-openmausbot",
+    "name": "milind-soni/OpenMausBot",
+    "description": "An open-source Grok Bot alternative that gives bots a virtual machine to use.",
+    "url": "https://github.com/milind-soni/OpenMausBot",
+    "category": "AI",
+    "tags": [
+      "ai-agents",
+      "automation",
+      "virtual-machine"
+    ],
+    "language": "TypeScript",
+    "stars": 33283,
+    "dateAdded": "2026-12-25",
+    "forks": 4812,
+    "avatar": "https://avatars.githubusercontent.com/u/46266943?v=4",
+    "author": "milind-soni"
+  },
+  {
+    "slug": "flameshot-org-flameshot",
+    "name": "flameshot-org/flameshot",
+    "description": "A powerful yet simple to use screenshot software with annotation and editing tools.",
+    "url": "https://github.com/flameshot-org/flameshot",
+    "category": "Open Source",
+    "tags": [
+      "screenshot",
+      "annotations",
+      "cross-platform"
+    ],
+    "language": "C++",
+    "stars": 32007,
+    "dateAdded": "2026-12-25",
+    "forks": 2202,
+    "avatar": "https://avatars.githubusercontent.com/u/36951528?v=4",
+    "author": "flameshot-org"
+  },
+  {
+    "slug": "webtorrent-webtorrent",
+    "name": "webtorrent/webtorrent",
+    "description": "A streaming torrent client for the web that lets you play torrents directly in the browser.",
+    "url": "https://github.com/webtorrent/webtorrent",
+    "category": "Open Source",
+    "tags": [
+      "torrent",
+      "streaming",
+      "javascript"
+    ],
+    "language": "JavaScript",
+    "stars": 31501,
+    "dateAdded": "2026-12-25",
+    "forks": 2832,
+    "avatar": "https://avatars.githubusercontent.com/u/5800008?v=4",
+    "author": "webtorrent"
+  },
+  {
+    "slug": "earthtojake-text-to-cad",
+    "name": "earthtojake/text-to-cad",
+    "description": "A collection of agent skills for designing physical products with AI, covering CAD, robotics and hardware design.",
+    "url": "https://github.com/earthtojake/text-to-cad",
+    "category": "AI",
+    "tags": [
+      "cad",
+      "ai-skills",
+      "design"
+    ],
+    "language": "Python",
+    "stars": 29344,
+    "dateAdded": "2026-12-25",
+    "forks": 2817,
+    "avatar": "https://avatars.githubusercontent.com/u/10742417?v=4",
+    "author": "earthtojake"
+  },
+  {
+    "slug": "devolutions-unigetui",
+    "name": "Devolutions/UniGetUI",
+    "description": "A graphical interface for Windows package managers like Winget, Scoop, Chocolatey, Pip and NPM.",
+    "url": "https://github.com/Devolutions/UniGetUI",
+    "category": "Productivity",
+    "tags": [
+      "package-manager",
+      "windows",
+      "gui"
+    ],
+    "language": "C#",
+    "stars": 27982,
+    "dateAdded": "2026-12-25",
+    "forks": 1036,
+    "avatar": "https://avatars.githubusercontent.com/u/6097418?v=4",
+    "author": "Devolutions"
+  },
+  {
+    "slug": "anefzaoui-misterdownloadmanager",
+    "name": "anefzaoui/misterdownloadmanager",
+    "description": "An open-source, clean-room download manager with a fast native desktop interface.",
+    "url": "https://github.com/anefzaoui/misterdownloadmanager",
+    "category": "Productivity",
+    "tags": [
+      "download-manager",
+      "rust",
+      "desktop"
+    ],
+    "language": "Rust",
+    "stars": 27095,
+    "dateAdded": "2026-12-25",
+    "forks": 2225,
+    "avatar": "https://avatars.githubusercontent.com/u/1832078?v=4",
+    "author": "anefzaoui"
+  },
+  {
+    "slug": "koimsurai-arke",
+    "name": "Koimsurai/Arke",
+    "description": "A fast, beautiful file explorer for Windows built with Rust that never makes you wait.",
+    "url": "https://github.com/Koimsurai/Arke",
+    "category": "Productivity",
+    "tags": [
+      "file-manager",
+      "windows",
+      "rust"
+    ],
+    "language": "Rust",
+    "stars": 26678,
+    "dateAdded": "2026-12-25",
+    "forks": 1065,
+    "avatar": "https://avatars.githubusercontent.com/u/132542914?v=4",
+    "author": "Koimsurai"
+  },
+  {
+    "slug": "ql-win-quicklook",
+    "name": "QL-Win/QuickLook",
+    "description": "Brings the macOS Quick Look feature to Windows, letting you preview files by pressing Space.",
+    "url": "https://github.com/QL-Win/QuickLook",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "preview",
+      "utility"
+    ],
+    "language": "C#",
+    "stars": 26485,
+    "dateAdded": "2026-12-25",
+    "forks": 1405,
+    "avatar": "https://avatars.githubusercontent.com/u/41779057?v=4",
+    "author": "QL-Win"
+  },
+  {
+    "slug": "humansignal-labelimg",
+    "name": "HumanSignal/labelImg",
+    "description": "A popular image annotation tool for labeling datasets used in machine learning.",
+    "url": "https://github.com/HumanSignal/labelImg",
+    "category": "AI",
+    "tags": [
+      "image-annotation",
+      "labeling",
+      "computer-vision"
+    ],
+    "language": "Python",
+    "stars": 25004,
+    "dateAdded": "2026-12-25",
+    "forks": 6583,
+    "avatar": "https://avatars.githubusercontent.com/u/48309720?v=4",
+    "author": "HumanSignal"
+  },
+  {
+    "slug": "different-ai-openwork",
+    "name": "different-ai/openwork",
+    "description": "An open-source alternative to Claude Cowork, powered by OpenCode.",
+    "url": "https://github.com/different-ai/openwork",
+    "category": "AI",
+    "tags": [
+      "ai-agents",
+      "coding-agent",
+      "open-source"
+    ],
+    "language": "TypeScript",
+    "stars": 24881,
+    "dateAdded": "2026-12-25",
+    "forks": 2556,
+    "avatar": "https://avatars.githubusercontent.com/u/118544361?v=4",
+    "author": "different-ai"
+  },
+  {
+    "slug": "ntdevlabs-tiny11builder",
+    "name": "ntdevlabs/tiny11builder",
+    "description": "A WinUI app for building smaller, customized Windows 11 images.",
+    "url": "https://github.com/ntdevlabs/tiny11builder",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "debloat",
+      "iso"
+    ],
+    "language": "C#",
+    "stars": 23221,
+    "dateAdded": "2026-12-25",
+    "forks": 1755,
+    "avatar": "https://avatars.githubusercontent.com/u/38796849?v=4",
+    "author": "ntdevlabs"
+  },
+  {
+    "slug": "rem0o-fancontrol-releases",
+    "name": "Rem0o/FanControl.Releases",
+    "description": "The release repository for Fan Control, a highly customizable fan controlling software for Windows.",
+    "url": "https://github.com/Rem0o/FanControl.Releases",
+    "category": "Open Source",
+    "tags": [
+      "fan-control",
+      "windows",
+      "hardware"
+    ],
+    "language": null,
+    "stars": 21864,
+    "dateAdded": "2026-12-25",
+    "forks": 647,
+    "avatar": "https://avatars.githubusercontent.com/u/14118956?v=4",
+    "author": "Rem0o"
+  },
+  {
+    "slug": "gelenmedya-rustyfiles",
+    "name": "gelenmedya/rustyfiles",
+    "description": "A fast file manager for Windows and macOS with tabs, dual panes and archive support that never freezes.",
+    "url": "https://github.com/gelenmedya/rustyfiles",
+    "category": "Productivity",
+    "tags": [
+      "file-manager",
+      "rust",
+      "cross-platform"
+    ],
+    "language": "Rust",
+    "stars": 21341,
+    "dateAdded": "2026-12-25",
+    "forks": 1282,
+    "avatar": "https://avatars.githubusercontent.com/u/193025872?v=4",
+    "author": "gelenmedya"
+  },
+  {
+    "slug": "0x192-universal-android-debloater",
+    "name": "0x192/universal-android-debloater",
+    "description": "A cross-platform GUI written in Rust that uses ADB to debloat non-rooted Android devices.",
+    "url": "https://github.com/0x192/universal-android-debloater",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "debloat",
+      "adb"
+    ],
+    "language": "Rust",
+    "stars": 20718,
+    "dateAdded": "2026-12-25",
+    "forks": 1083,
+    "avatar": "https://avatars.githubusercontent.com/u/55300518?v=4",
+    "author": "0x192"
+  },
+  {
+    "slug": "wulkano-kap",
+    "name": "wulkano/Kap",
+    "description": "An open-source screen recorder built with web technology.",
+    "url": "https://github.com/wulkano/Kap",
+    "category": "Productivity",
+    "tags": [
+      "screen-recorder",
+      "capture",
+      "electron"
+    ],
+    "language": "TypeScript",
+    "stars": 19460,
+    "dateAdded": "2026-12-25",
+    "forks": 903,
+    "avatar": "https://avatars.githubusercontent.com/u/16321113?v=4",
+    "author": "wulkano"
+  },
+  {
+    "slug": "clsid2-mpc-hc",
+    "name": "clsid2/mpc-hc",
+    "description": "Media Player Classic, the lightweight, long-standing Windows video player.",
+    "url": "https://github.com/clsid2/mpc-hc",
+    "category": "Open Source",
+    "tags": [
+      "media-player",
+      "windows",
+      "video"
+    ],
+    "language": "C++",
+    "stars": 16492,
+    "dateAdded": "2026-12-25",
+    "forks": 696,
+    "avatar": "https://avatars.githubusercontent.com/u/4704996?v=4",
+    "author": "clsid2"
+  },
+  {
+    "slug": "rokartur-rscode",
+    "name": "rokartur/rscode",
+    "description": "Visual Studio Code, rebuilt in Rust.",
+    "url": "https://github.com/rokartur/rscode",
+    "category": "Developer Tools",
+    "tags": [
+      "editor",
+      "rust",
+      "vscode"
+    ],
+    "language": "Rust",
+    "stars": 16027,
+    "dateAdded": "2026-12-25",
+    "forks": 1027,
+    "avatar": "https://avatars.githubusercontent.com/u/79342641?v=4",
+    "author": "rokartur"
+  },
+  {
+    "slug": "kleampa-not-paid",
+    "name": "kleampa/not-paid",
+    "description": "A tiny script that fades out the page every day until the client pays for the work.",
+    "url": "https://github.com/kleampa/not-paid",
+    "category": "Developer Tools",
+    "tags": [
+      "css",
+      "humor",
+      "frontend"
+    ],
+    "language": "JavaScript",
+    "stars": 15692,
+    "dateAdded": "2026-12-25",
+    "forks": 1027,
+    "avatar": "https://avatars.githubusercontent.com/u/1394512?v=4",
+    "author": "kleampa"
+  },
+  {
+    "slug": "yerongai-office-tool",
+    "name": "YerongAI/Office-Tool",
+    "description": "Office Tool Plus localization projects for deploying and configuring Microsoft Office.",
+    "url": "https://github.com/YerongAI/Office-Tool",
+    "category": "Productivity",
+    "tags": [
+      "office",
+      "deployment",
+      "windows"
+    ],
+    "language": "PowerShell",
+    "stars": 15011,
+    "dateAdded": "2026-12-25",
+    "forks": 1107,
+    "avatar": "https://avatars.githubusercontent.com/u/44803668?v=4",
+    "author": "YerongAI"
+  },
+  {
+    "slug": "itsfatduck-optimizerduck",
+    "name": "itsfatduck/optimizerDuck",
+    "description": "A free, open-source Windows optimization tool focused on performance, privacy and simplicity.",
+    "url": "https://github.com/itsfatduck/optimizerDuck",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "optimization",
+      "privacy"
+    ],
+    "language": "C#",
+    "stars": 14955,
+    "dateAdded": "2026-12-25",
+    "forks": 657,
+    "avatar": "https://avatars.githubusercontent.com/u/124025976?v=4",
+    "author": "itsfatduck"
+  },
+  {
+    "slug": "openchamber-openchamber",
+    "name": "openchamber/openchamber",
+    "description": "An open-source agentic development environment based on the OpenCode AI agent, for working with one agent or coordinating dozens.",
+    "url": "https://github.com/openchamber/openchamber",
+    "category": "AI",
+    "tags": [
+      "ai-agents",
+      "coding-agent",
+      "workspace"
+    ],
+    "language": "TypeScript",
+    "stars": 14023,
+    "dateAdded": "2026-12-25",
+    "forks": 1706,
+    "avatar": "https://avatars.githubusercontent.com/u/265872876?v=4",
+    "author": "openchamber"
+  },
+  {
+    "slug": "huhdept-winrust",
+    "name": "HuhDept/WinRust",
+    "description": "A Windows shell replacement written in Rust with taskbar, file manager, NTFS search, task manager and more.",
+    "url": "https://github.com/HuhDept/WinRust",
+    "category": "Open Source",
+    "tags": [
+      "windows",
+      "shell",
+      "rust"
+    ],
+    "language": "Rust",
+    "stars": 13920,
+    "dateAdded": "2026-12-25",
+    "forks": 816,
+    "avatar": "https://avatars.githubusercontent.com/u/371480720?v=4",
+    "author": "HuhDept"
+  },
+  {
+    "slug": "routinemiku-apkstart",
+    "name": "RoutineMiku/apkstart",
+    "description": "Runs Android APKs on Windows with a self-contained QEMU runtime, as independent windows with desktop icons.",
+    "url": "https://github.com/RoutineMiku/apkstart",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "windows",
+      "qemu"
+    ],
+    "language": "JavaScript",
+    "stars": 13699,
+    "dateAdded": "2026-12-25",
+    "forks": 1255,
+    "avatar": "https://avatars.githubusercontent.com/u/52089759?v=4",
+    "author": "RoutineMiku"
+  },
+  {
+    "slug": "anchore-grype",
+    "name": "anchore/grype",
+    "description": "A vulnerability scanner for container images and filesystems.",
+    "url": "https://github.com/anchore/grype",
+    "category": "Security",
+    "tags": [
+      "vulnerability-scanner",
+      "containers",
+      "devsecops"
+    ],
+    "language": "Go",
+    "stars": 13538,
+    "dateAdded": "2026-12-25",
+    "forks": 1014,
+    "avatar": "https://avatars.githubusercontent.com/u/16208487?v=4",
+    "author": "anchore"
+  },
+  {
+    "slug": "arkenfox-user-js",
+    "name": "arkenfox/user.js",
+    "description": "A comprehensive user.js template for configuring Firefox privacy, security and anti-tracking.",
+    "url": "https://github.com/arkenfox/user.js",
+    "category": "Security",
+    "tags": [
+      "firefox",
+      "privacy",
+      "user-js"
+    ],
+    "language": "JavaScript",
+    "stars": 13056,
+    "dateAdded": "2026-12-25",
+    "forks": 556,
+    "avatar": "https://avatars.githubusercontent.com/u/71147620?v=4",
+    "author": "arkenfox"
+  },
+  {
+    "slug": "crmne-spotifast",
+    "name": "crmne/spotifast",
+    "description": "A lightweight native Spotify client for your whole library and local playback.",
+    "url": "https://github.com/crmne/spotifast",
+    "category": "Open Source",
+    "tags": [
+      "spotify",
+      "music",
+      "rust"
+    ],
+    "language": "Rust",
+    "stars": 12566,
+    "dateAdded": "2026-12-25",
+    "forks": 827,
+    "avatar": "https://avatars.githubusercontent.com/u/106617?v=4",
+    "author": "crmne"
+  },
+  {
+    "slug": "offa-android-foss",
+    "name": "offa/android-foss",
+    "description": "A curated list of free and open-source software for Android that protects freedom and privacy.",
+    "url": "https://github.com/offa/android-foss",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "foss",
+      "awesome-list"
+    ],
+    "language": "Python",
+    "stars": 11966,
+    "dateAdded": "2026-12-25",
+    "forks": 612,
+    "avatar": "https://avatars.githubusercontent.com/u/8887756?v=4",
+    "author": "offa"
+  },
+  {
+    "slug": "timschneeb-awesome-shizuku",
+    "name": "timschneeb/awesome-shizuku",
+    "description": "A curated list of awesome Android apps that make use of Shizuku.",
+    "url": "https://github.com/timschneeb/awesome-shizuku",
+    "category": "Learning",
+    "tags": [
+      "android",
+      "shizuku",
+      "awesome-list"
+    ],
+    "language": "Python",
+    "stars": 11401,
+    "dateAdded": "2026-12-25",
+    "forks": 375,
+    "avatar": "https://avatars.githubusercontent.com/u/38386967?v=4",
+    "author": "timschneeb"
+  },
+  {
+    "slug": "thtbee-nectarlink",
+    "name": "thtbee/nectarlink",
+    "description": "Local-first, end-to-end connection that makes your Android phone and PC work as one across Windows, Mac and Linux.",
+    "url": "https://github.com/thtbee/nectarlink",
+    "category": "Productivity",
+    "tags": [
+      "android",
+      "phone-link",
+      "file-sharing"
+    ],
+    "language": "Rust",
+    "stars": 10826,
+    "dateAdded": "2026-12-25",
+    "forks": 839,
+    "avatar": "https://avatars.githubusercontent.com/u/302257494?v=4",
+    "author": "thtbee"
+  },
+  {
+    "slug": "realidkroo-mochy-music",
+    "name": "realidkroo/Mochy-Music",
+    "description": "A modern, sleek-looking Android music player.",
+    "url": "https://github.com/realidkroo/Mochy-Music",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "music-player",
+      "kotlin"
+    ],
+    "language": "Kotlin",
+    "stars": 10791,
+    "dateAdded": "2026-12-25",
+    "forks": 381,
+    "avatar": "https://avatars.githubusercontent.com/u/123474119?v=4",
+    "author": "realidkroo"
+  },
+  {
+    "slug": "runcat-dev-runcat365",
+    "name": "runcat-dev/RunCat365",
+    "description": "A cute running cat animation on your Windows taskbar that reflects system usage.",
+    "url": "https://github.com/runcat-dev/RunCat365",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "taskbar",
+      "fun"
+    ],
+    "language": "C#",
+    "stars": 10390,
+    "dateAdded": "2026-12-25",
+    "forks": 849,
+    "avatar": "https://avatars.githubusercontent.com/u/285729047?v=4",
+    "author": "runcat-dev"
+  },
+  {
+    "slug": "yang991178-fluent-reader",
+    "name": "yang991178/fluent-reader",
+    "description": "A modern desktop RSS reader built with Electron, React and Fluent UI.",
+    "url": "https://github.com/yang991178/fluent-reader",
+    "category": "Open Source",
+    "tags": [
+      "rss",
+      "reader",
+      "electron"
+    ],
+    "language": "TypeScript",
+    "stars": 9844,
+    "dateAdded": "2026-12-25",
+    "forks": 555,
+    "avatar": "https://avatars.githubusercontent.com/u/16064741?v=4",
+    "author": "yang991178"
+  },
+  {
+    "slug": "corebunch-instatic",
+    "name": "CoreBunch/Instatic",
+    "description": "An open-source, agentic self-hosted visual CMS outputting clean static pages, positioned as an alternative to Webflow, Framer and WordPress.",
+    "url": "https://github.com/CoreBunch/Instatic",
+    "category": "Self Hosted",
+    "tags": [
+      "cms",
+      "website-builder",
+      "ai"
+    ],
+    "language": "TypeScript",
+    "stars": 9233,
+    "dateAdded": "2026-12-25",
+    "forks": 890,
+    "avatar": "https://avatars.githubusercontent.com/u/200088650?v=4",
+    "author": "CoreBunch"
+  },
+  {
+    "slug": "teambitchord-bitchord",
+    "name": "TeamBitChord/BitChord",
+    "description": "A modern YouTube Music client for Android with a clean aesthetic inspired by Apple Music.",
+    "url": "https://github.com/TeamBitChord/BitChord",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "youtube-music",
+      "music-player"
+    ],
+    "language": "Kotlin",
+    "stars": 9179,
+    "dateAdded": "2026-12-25",
+    "forks": 1255,
+    "avatar": "https://avatars.githubusercontent.com/u/336491910?v=4",
+    "author": "TeamBitChord"
+  },
+  {
+    "slug": "mornyeapp-mornye",
+    "name": "mornyeapp/Mornye",
+    "description": "A mobile music utility built with Flutter and Rust for high-quality audio management.",
+    "url": "https://github.com/mornyeapp/Mornye",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "music",
+      "flutter"
+    ],
+    "language": "Dart",
+    "stars": 8879,
+    "dateAdded": "2026-12-25",
+    "forks": 528,
+    "avatar": "https://avatars.githubusercontent.com/u/275997661?v=4",
+    "author": "mornyeapp"
+  },
+  {
+    "slug": "krisgfx9-wireless-device-battery-monitor",
+    "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+    "description": "Shows the battery level of wireless mice, headsets, keyboards and controllers on Windows.",
+    "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "battery",
+      "hardware"
+    ],
+    "language": "C++",
+    "stars": 8479,
+    "dateAdded": "2026-12-25",
+    "forks": 684,
+    "avatar": "https://avatars.githubusercontent.com/u/85200472?v=4",
+    "author": "krisgfx9"
+  },
+  {
+    "slug": "open-mmlab-mmpose",
+    "name": "open-mmlab/mmpose",
+    "description": "OpenMMLab's pose estimation toolbox and benchmark.",
+    "url": "https://github.com/open-mmlab/mmpose",
+    "category": "AI",
+    "tags": [
+      "pose-estimation",
+      "computer-vision",
+      "pytorch"
+    ],
+    "language": "Python",
+    "stars": 8139,
+    "dateAdded": "2026-12-25",
+    "forks": 1556,
+    "avatar": "https://avatars.githubusercontent.com/u/10245193?v=4",
+    "author": "open-mmlab"
+  },
+  {
+    "slug": "aniyomiorg-aniyomi",
+    "name": "aniyomiorg/aniyomi",
+    "description": "An app for reading manga and watching anime on Android.",
+    "url": "https://github.com/aniyomiorg/aniyomi",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "anime",
+      "manga"
+    ],
+    "language": "Kotlin",
+    "stars": 7929,
+    "dateAdded": "2026-12-25",
+    "forks": 728,
+    "avatar": "https://avatars.githubusercontent.com/u/136799407?v=4",
+    "author": "aniyomiorg"
+  },
+  {
+    "slug": "clash-projects-lastwave-native",
+    "name": "Clash-Projects/LastWave-Native",
+    "description": "A simple Android YouTube Music client with a Material UI, liquid glass styling and bit-perfect playback.",
+    "url": "https://github.com/Clash-Projects/LastWave-Native",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "youtube-music",
+      "music-player"
+    ],
+    "language": "Kotlin",
+    "stars": 7740,
+    "dateAdded": "2026-12-25",
+    "forks": 314,
+    "avatar": "https://avatars.githubusercontent.com/u/320957147?v=4",
+    "author": "Clash-Projects"
+  },
+  {
+    "slug": "phoboslab-qoi",
+    "name": "phoboslab/qoi",
+    "description": "The Quite OK Image Format, designed for fast, lossless image compression with a trivially simple encoder.",
+    "url": "https://github.com/phoboslab/qoi",
+    "category": "Developer Tools",
+    "tags": [
+      "image-format",
+      "compression",
+      "c"
+    ],
+    "language": "C",
+    "stars": 7591,
+    "dateAdded": "2026-12-25",
+    "forks": 382,
+    "avatar": "https://avatars.githubusercontent.com/u/443987?v=4",
+    "author": "phoboslab"
+  },
+  {
+    "slug": "qbittorrent-search-plugins",
+    "name": "qbittorrent/search-plugins",
+    "description": "Search plugins for qBittorrent's built-in torrent search feature.",
+    "url": "https://github.com/qbittorrent/search-plugins",
+    "category": "Open Source",
+    "tags": [
+      "qbittorrent",
+      "plugins",
+      "search"
+    ],
+    "language": "Python",
+    "stars": 7355,
+    "dateAdded": "2026-12-25",
+    "forks": 634,
+    "avatar": "https://avatars.githubusercontent.com/u/2131270?v=4",
+    "author": "qbittorrent"
+  },
+  {
+    "slug": "elripalda-recomplauncher",
+    "name": "elripalda/RecompLauncher",
+    "description": "A launcher that lets you find, install, update and play PC recompilations from one place.",
+    "url": "https://github.com/elripalda/RecompLauncher",
+    "category": "Open Source",
+    "tags": [
+      "gaming",
+      "launcher",
+      "recompilation"
+    ],
+    "language": "Rust",
+    "stars": 6982,
+    "dateAdded": "2026-12-25",
+    "forks": 185,
+    "avatar": "https://avatars.githubusercontent.com/u/224081549?v=4",
+    "author": "elripalda"
+  },
+  {
+    "slug": "grapedjuice-ytm-rs",
+    "name": "grapedjuice/ytm-rs",
+    "description": "A fast, native YouTube Music desktop app for Windows, macOS and Linux built in Rust.",
+    "url": "https://github.com/grapedjuice/ytm-rs",
+    "category": "Open Source",
+    "tags": [
+      "youtube-music",
+      "music",
+      "rust"
+    ],
+    "language": "Rust",
+    "stars": 6462,
+    "dateAdded": "2026-12-25",
+    "forks": 572,
+    "avatar": "https://avatars.githubusercontent.com/u/82706397?v=4",
+    "author": "grapedjuice"
+  },
+  {
+    "slug": "builtbybel-bloatynosy",
+    "name": "builtbybel/Bloatynosy",
+    "description": "Bloatynosy, the open-source Windows debloater.",
+    "url": "https://github.com/builtbybel/Bloatynosy",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "debloat",
+      "utility"
+    ],
+    "language": "C#",
+    "stars": 6332,
+    "dateAdded": "2026-12-25",
+    "forks": 224,
+    "avatar": "https://avatars.githubusercontent.com/u/48735732?v=4",
+    "author": "builtbybel"
+  },
+  {
+    "slug": "webslides-webslides",
+    "name": "webslides/WebSlides",
+    "description": "Create beautiful HTML presentations in seconds with WebSlides.",
+    "url": "https://github.com/webslides/WebSlides",
+    "category": "Frontend",
+    "tags": [
+      "presentations",
+      "html",
+      "css"
+    ],
+    "language": "JavaScript",
+    "stars": 6328,
+    "dateAdded": "2026-12-25",
+    "forks": 583,
+    "avatar": "https://avatars.githubusercontent.com/u/13846397?v=4",
+    "author": "webslides"
+  },
+  {
+    "slug": "canton7-synctrayzor",
+    "name": "canton7/SyncTrayzor",
+    "description": "A Windows tray utility, filesystem watcher and launcher for Syncthing.",
+    "url": "https://github.com/canton7/SyncTrayzor",
+    "category": "Productivity",
+    "tags": [
+      "syncthing",
+      "windows",
+      "tray"
+    ],
+    "language": "C#",
+    "stars": 6168,
+    "dateAdded": "2026-12-25",
+    "forks": 421,
+    "avatar": "https://avatars.githubusercontent.com/u/568104?v=4",
+    "author": "canton7"
+  },
+  {
+    "slug": "t1m0thyj-windynamicdesktop",
+    "name": "t1m0thyj/WinDynamicDesktop",
+    "description": "A port of macOS Mojave's Dynamic Desktop feature to Windows.",
+    "url": "https://github.com/t1m0thyj/WinDynamicDesktop",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "wallpaper",
+      "desktop"
+    ],
+    "language": "C#",
+    "stars": 5087,
+    "dateAdded": "2026-12-25",
+    "forks": 300,
+    "avatar": "https://avatars.githubusercontent.com/u/22344007?v=4",
+    "author": "t1m0thyj"
+  },
+  {
+    "slug": "quiverlauncher-quiver-launcher",
+    "name": "QuiverLauncher/quiver-launcher",
+    "description": "A modern launcher for downloading, installing and running apps from GitHub and GitLab releases.",
+    "url": "https://github.com/QuiverLauncher/quiver-launcher",
+    "category": "Open Source",
+    "tags": [
+      "launcher",
+      "github-releases",
+      "app-manager"
+    ],
+    "language": "TypeScript",
+    "stars": 4992,
+    "dateAdded": "2026-12-25",
+    "forks": 160,
+    "avatar": "https://avatars.githubusercontent.com/u/333190493?v=4",
+    "author": "QuiverLauncher"
+  },
+  {
+    "slug": "sudiptacmd-homedroid",
+    "name": "sudiptacmd/homedroid",
+    "description": "Turn an old Android phone into a home server with SSH, web hosting and Jellyfin hardware transcoding.",
+    "url": "https://github.com/sudiptacmd/homedroid",
+    "category": "Self Hosted",
+    "tags": [
+      "android",
+      "home-server",
+      "ssh"
+    ],
+    "language": "Kotlin",
+    "stars": 4941,
+    "dateAdded": "2026-12-25",
+    "forks": 472,
+    "avatar": "https://avatars.githubusercontent.com/u/56980003?v=4",
+    "author": "sudiptacmd"
+  },
+  {
+    "slug": "shrey113-android-dex",
+    "name": "Shrey113/Android-Dex",
+    "description": "A universal Samsung DeX alternative that lets Android apps run on Windows and Linux devices.",
+    "url": "https://github.com/Shrey113/Android-Dex",
+    "category": "Open Source",
+    "tags": [
+      "android",
+      "dex",
+      "desktop-mode"
+    ],
+    "language": "HTML",
+    "stars": 4328,
+    "dateAdded": "2026-12-25",
+    "forks": 316,
+    "avatar": "https://avatars.githubusercontent.com/u/168445869?v=4",
+    "author": "Shrey113"
+  },
+  {
+    "slug": "xevrion-hatchzip",
+    "name": "xevrion/hatchzip",
+    "description": "A free, open-source archive extractor for Windows, macOS and Linux.",
+    "url": "https://github.com/xevrion/hatchzip",
+    "category": "Productivity",
+    "tags": [
+      "archive",
+      "extractor",
+      "rust"
+    ],
+    "language": "Rust",
+    "stars": 4069,
+    "dateAdded": "2026-12-25",
+    "forks": 158,
+    "avatar": "https://avatars.githubusercontent.com/u/77008538?v=4",
+    "author": "xevrion"
+  },
+  {
+    "slug": "ravindu644-droidspaces-oss",
+    "name": "ravindu644/Droidspaces-OSS",
+    "description": "A lightweight LXC-like container runtime for Android and Linux for running full Linux distributions on Android.",
+    "url": "https://github.com/ravindu644/Droidspaces-OSS",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "containers",
+      "linux"
+    ],
+    "language": "Kotlin",
+    "stars": 3817,
+    "dateAdded": "2026-12-25",
+    "forks": 371,
+    "avatar": "https://avatars.githubusercontent.com/u/126038496?v=4",
+    "author": "ravindu644"
+  },
+  {
+    "slug": "surgedm-surge",
+    "name": "SurgeDM/Surge",
+    "description": "A blazing fast TUI download manager built in Go for power users.",
+    "url": "https://github.com/SurgeDM/Surge",
+    "category": "CLI",
+    "tags": [
+      "download-manager",
+      "tui",
+      "go"
+    ],
+    "language": "Go",
+    "stars": 3683,
+    "dateAdded": "2026-12-25",
+    "forks": 168,
+    "avatar": "https://avatars.githubusercontent.com/u/255338283?v=4",
+    "author": "SurgeDM"
+  },
+  {
+    "slug": "biolend83-tubehaus",
+    "name": "biolend83/tubehaus",
+    "description": "A private YouTube client that can be self-hosted with a single docker compose file.",
+    "url": "https://github.com/biolend83/tubehaus",
+    "category": "Self Hosted",
+    "tags": [
+      "youtube",
+      "privacy",
+      "self-hosted"
+    ],
+    "language": "JavaScript",
+    "stars": 3656,
+    "dateAdded": "2026-12-25",
+    "forks": 265,
+    "avatar": "https://avatars.githubusercontent.com/u/258010694?v=4",
+    "author": "biolend83"
+  },
+  {
+    "slug": "altramayor-f3",
+    "name": "AltraMayor/f3",
+    "description": "F3, a tool that fights flash fraud by testing flash drives for real capacity and speed.",
+    "url": "https://github.com/AltraMayor/f3",
+    "category": "Productivity",
+    "tags": [
+      "flash-drive",
+      "storage",
+      "testing"
+    ],
+    "language": "C",
+    "stars": 3545,
+    "dateAdded": "2026-12-25",
+    "forks": 186,
+    "avatar": "https://avatars.githubusercontent.com/u/727014?v=4",
+    "author": "AltraMayor"
+  },
+  {
+    "slug": "zenhosta-9drive",
+    "name": "zenhosta/9drive",
+    "description": "A storage gateway web app for connecting multiple Google Drive accounts into one.",
+    "url": "https://github.com/zenhosta/9drive",
+    "category": "Self Hosted",
+    "tags": [
+      "storage",
+      "google-drive",
+      "gateway"
+    ],
+    "language": "TypeScript",
+    "stars": 3319,
+    "dateAdded": "2026-12-25",
+    "forks": 626,
+    "avatar": "https://avatars.githubusercontent.com/u/287358902?v=4",
+    "author": "zenhosta"
+  },
+  {
+    "slug": "ppmpreetham-bui",
+    "name": "ppmpreetham/BUI",
+    "description": "Blender's GPU-accelerated UI decoupled from its original codebase, with bindings for Rust, Python, JS, React, C and C++.",
+    "url": "https://github.com/ppmpreetham/BUI",
+    "category": "Developer Tools",
+    "tags": [
+      "gui",
+      "blender",
+      "gpu"
+    ],
+    "language": "C++",
+    "stars": 2929,
+    "dateAdded": "2026-12-25",
+    "forks": 137,
+    "avatar": "https://avatars.githubusercontent.com/u/75422607?v=4",
+    "author": "ppmpreetham"
+  },
+  {
+    "slug": "atomsprout-vphone-windows",
+    "name": "atomsprout/vphone-windows",
+    "description": "Runs a full emulated iOS virtual iPhone as a windowed app on x86-64 Windows using QEMU.",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "category": "Open Source",
+    "tags": [
+      "ios",
+      "emulator",
+      "windows"
+    ],
+    "language": "Swift",
+    "stars": 2597,
+    "dateAdded": "2026-12-25",
+    "forks": 298,
+    "avatar": "https://avatars.githubusercontent.com/u/355637793?v=4",
+    "author": "atomsprout"
+  },
+  {
+    "slug": "mkckr0-audio-share",
+    "name": "mkckr0/audio-share",
+    "description": "Shares a Windows or Linux computer's audio to an Android phone over the network.",
+    "url": "https://github.com/mkckr0/audio-share",
+    "category": "Open Source",
+    "tags": [
+      "audio",
+      "streaming",
+      "android"
+    ],
+    "language": "C++",
+    "stars": 2246,
+    "dateAdded": "2026-12-25",
+    "forks": 140,
+    "avatar": "https://avatars.githubusercontent.com/u/26296627?v=4",
+    "author": "mkckr0"
+  },
+  {
+    "slug": "uwetrottmann-seriesguide",
+    "name": "UweTrottmann/SeriesGuide",
+    "description": "Track your favorite TV shows and movies with this Android app.",
+    "url": "https://github.com/UweTrottmann/SeriesGuide",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "tv-shows",
+      "tracker"
+    ],
+    "language": "Kotlin",
+    "stars": 2173,
+    "dateAdded": "2026-12-25",
+    "forks": 421,
+    "avatar": "https://avatars.githubusercontent.com/u/888674?v=4",
+    "author": "UweTrottmann"
+  },
+  {
+    "slug": "dechamps-flexasio",
+    "name": "dechamps/FlexASIO",
+    "description": "A flexible universal ASIO driver built on PortAudio that supports WASAPI, DirectSound and other backends.",
+    "url": "https://github.com/dechamps/FlexASIO",
+    "category": "Open Source",
+    "tags": [
+      "audio",
+      "asio",
+      "driver"
+    ],
+    "language": "C++",
+    "stars": 2123,
+    "dateAdded": "2026-12-25",
+    "forks": 123,
+    "avatar": "https://avatars.githubusercontent.com/u/866859?v=4",
+    "author": "dechamps"
+  },
+  {
+    "slug": "ikatson-rqbit",
+    "name": "ikatson/rqbit",
+    "description": "A bittorrent client written in Rust.",
+    "url": "https://github.com/ikatson/rqbit",
+    "category": "Open Source",
+    "tags": [
+      "bittorrent",
+      "rust",
+      "downloader"
+    ],
+    "language": "Rust",
+    "stars": 2116,
+    "dateAdded": "2026-12-25",
+    "forks": 287,
+    "avatar": "https://avatars.githubusercontent.com/u/221386?v=4",
+    "author": "ikatson"
+  },
+  {
+    "slug": "opentodoapp-opentodo",
+    "name": "OpenTodoApp/OpenTodo",
+    "description": "An open-source, local-first task manager you can host yourself.",
+    "url": "https://github.com/OpenTodoApp/OpenTodo",
+    "category": "Self Hosted",
+    "tags": [
+      "task-manager",
+      "local-first",
+      "self-hosted"
+    ],
+    "language": "TypeScript",
+    "stars": 2005,
+    "dateAdded": "2026-12-25",
+    "forks": 196,
+    "avatar": "https://avatars.githubusercontent.com/u/348410951?v=4",
+    "author": "OpenTodoApp"
+  },
+  {
+    "slug": "nwinkler-atom-keyboard-shortcuts",
+    "name": "nwinkler/atom-keyboard-shortcuts",
+    "description": "A handy list of keyboard shortcuts for the Atom text editor.",
+    "url": "https://github.com/nwinkler/atom-keyboard-shortcuts",
+    "category": "Learning",
+    "tags": [
+      "shortcuts",
+      "atom",
+      "cheatsheet"
+    ],
+    "language": null,
+    "stars": 1922,
+    "dateAdded": "2026-12-25",
+    "forks": 485,
+    "avatar": "https://avatars.githubusercontent.com/u/907063?v=4",
+    "author": "nwinkler"
+  },
+  {
+    "slug": "aliumutidiz-frame-rust",
+    "name": "aliumutidiz/frame-rust",
+    "description": "A lightweight Windows 10/11 live wallpaper engine in Rust that supports Wallpaper Engine scenes.",
+    "url": "https://github.com/aliumutidiz/frame-rust",
+    "category": "Open Source",
+    "tags": [
+      "wallpaper",
+      "windows",
+      "rust"
+    ],
+    "language": "Rust",
+    "stars": 1786,
+    "dateAdded": "2026-12-25",
+    "forks": 83,
+    "avatar": "https://avatars.githubusercontent.com/u/68105991?v=4",
+    "author": "aliumutidiz"
+  },
+  {
+    "slug": "daedlock-hyperbox",
+    "name": "daedlock/hyperbox",
+    "description": "Hyper fast email client for the modern human, written in Rust for Linux, macOS and Windows.",
+    "url": "https://github.com/daedlock/hyperbox",
+    "category": "Open Source",
+    "tags": [
+      "email",
+      "rust",
+      "desktop"
+    ],
+    "language": "Rust",
+    "stars": 1725,
+    "dateAdded": "2026-12-25",
+    "forks": 89,
+    "avatar": "https://avatars.githubusercontent.com/u/842346?v=4",
+    "author": "daedlock"
+  },
+  {
+    "slug": "radek-sprta-awesome-game-remakes",
+    "name": "radek-sprta/awesome-game-remakes",
+    "description": "An actively maintained list of open-source remakes of classic games.",
+    "url": "https://github.com/radek-sprta/awesome-game-remakes",
+    "category": "Learning",
+    "tags": [
+      "gaming",
+      "remakes",
+      "awesome-list"
+    ],
+    "language": null,
+    "stars": 1661,
+    "dateAdded": "2026-12-25",
+    "forks": 100,
+    "avatar": "https://avatars.githubusercontent.com/u/8342657?v=4",
+    "author": "radek-sprta"
+  },
+  {
+    "slug": "nimbra-mail-desktop",
+    "name": "nimbra-mail/desktop",
+    "description": "A native, GPU-drawn email client written in Rust for macOS, Windows and Linux.",
+    "url": "https://github.com/nimbra-mail/desktop",
+    "category": "Open Source",
+    "tags": [
+      "email",
+      "rust",
+      "desktop"
+    ],
+    "language": "Rust",
+    "stars": 1496,
+    "dateAdded": "2026-12-25",
+    "forks": 99,
+    "avatar": "https://avatars.githubusercontent.com/u/361713711?v=4",
+    "author": "nimbra-mail"
+  },
+  {
+    "slug": "ma1co-openmemories-tweak",
+    "name": "ma1co/OpenMemories-Tweak",
+    "description": "An app to unlock hidden settings on Sony cameras, such as removing the 30-minute recording limit.",
+    "url": "https://github.com/ma1co/OpenMemories-Tweak",
+    "category": "Open Source",
+    "tags": [
+      "sony",
+      "camera",
+      "tweak"
+    ],
+    "language": "Java",
+    "stars": 1491,
+    "dateAdded": "2026-12-25",
+    "forks": 133,
+    "avatar": "https://avatars.githubusercontent.com/u/12417797?v=4",
+    "author": "ma1co"
+  },
+  {
+    "slug": "adguardteam-adguardsdnsfilter",
+    "name": "AdguardTeam/AdGuardSDNSFilter",
+    "description": "The AdGuard DNS filter, a curated blocklist for blocking ads and trackers at the DNS level.",
+    "url": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
+    "category": "Security",
+    "tags": [
+      "adblock",
+      "dns",
+      "filter-list"
+    ],
+    "language": "Adblock Filter List",
+    "stars": 1478,
+    "dateAdded": "2026-12-25",
+    "forks": 209,
+    "avatar": "https://avatars.githubusercontent.com/u/8361145?v=4",
+    "author": "AdguardTeam"
+  },
+  {
+    "slug": "bartuzen-qbitcontroller",
+    "name": "Bartuzen/qBitController",
+    "description": "Control qBittorrent from any Android device.",
+    "url": "https://github.com/Bartuzen/qBitController",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "qbittorrent",
+      "remote-control"
+    ],
+    "language": "Kotlin",
+    "stars": 1415,
+    "dateAdded": "2026-12-25",
+    "forks": 52,
+    "avatar": "https://avatars.githubusercontent.com/u/15032958?v=4",
+    "author": "Bartuzen"
+  },
+  {
+    "slug": "vrongithub-rustcord",
+    "name": "VRonGitHub/RustCord",
+    "description": "A lightweight native Discord client for Windows, Linux and macOS written in Rust, without Electron.",
+    "url": "https://github.com/VRonGitHub/RustCord",
+    "category": "Open Source",
+    "tags": [
+      "discord",
+      "rust",
+      "chat"
+    ],
+    "language": "Rust",
+    "stars": 1382,
+    "dateAdded": "2026-12-25",
+    "forks": 163,
+    "avatar": "https://avatars.githubusercontent.com/u/86602584?v=4",
+    "author": "VRonGitHub"
+  },
+  {
+    "slug": "aleixrodriala-newtube",
+    "name": "aleixrodriala/newtube",
+    "description": "SmartTube for phones: an open-source YouTube client for Android with background play, PiP, SponsorBlock and offline saving.",
+    "url": "https://github.com/aleixrodriala/newtube",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "youtube",
+      "media"
+    ],
+    "language": "Java",
+    "stars": 1340,
+    "dateAdded": "2026-12-25",
+    "forks": 105,
+    "avatar": "https://avatars.githubusercontent.com/u/11310358?v=4",
+    "author": "aleixrodriala"
+  },
+  {
+    "slug": "vendicated-discordphoenixpatcher",
+    "name": "Vendicated/DiscordPhoenixPatcher",
+    "description": "Downloads and unlocks official Discord Phoenix builds on Desktop and Android by removing the account access gate.",
+    "url": "https://github.com/Vendicated/DiscordPhoenixPatcher",
+    "category": "Open Source",
+    "tags": [
+      "discord",
+      "patcher",
+      "desktop"
+    ],
+    "language": "TypeScript",
+    "stars": 1264,
+    "dateAdded": "2026-12-25",
+    "forks": 63,
+    "avatar": "https://avatars.githubusercontent.com/u/45497981?v=4",
+    "author": "Vendicated"
+  },
+  {
+    "slug": "portapps-portapps",
+    "name": "portapps/portapps",
+    "description": "A collection of portable apps for Windows packaged for easy, install-free use.",
+    "url": "https://github.com/portapps/portapps",
+    "category": "Productivity",
+    "tags": [
+      "portable-apps",
+      "windows",
+      "collection"
+    ],
+    "language": "Go",
+    "stars": 1246,
+    "dateAdded": "2026-12-25",
+    "forks": 81,
+    "avatar": "https://avatars.githubusercontent.com/u/33734063?v=4",
+    "author": "portapps"
+  },
+  {
+    "slug": "udayraj123-omrchecker",
+    "name": "Udayraj123/OMRChecker",
+    "description": "Evaluate OMR answer sheets quickly and accurately using a scanner or phone camera.",
+    "url": "https://github.com/Udayraj123/OMRChecker",
+    "category": "Productivity",
+    "tags": [
+      "omr",
+      "education",
+      "python"
+    ],
+    "language": "Python",
+    "stars": 1214,
+    "dateAdded": "2026-12-25",
+    "forks": 547,
+    "avatar": "https://avatars.githubusercontent.com/u/16881051?v=4",
+    "author": "Udayraj123"
+  },
+  {
+    "slug": "riteshp2001-mpvrx",
+    "name": "Riteshp2001/mpvRx",
+    "description": "A feature-packed mpv-based media player fork with themes, gestures, HDR and upscaling.",
+    "url": "https://github.com/Riteshp2001/mpvRx",
+    "category": "Open Source",
+    "tags": [
+      "mpv",
+      "media-player",
+      "android"
+    ],
+    "language": "Kotlin",
+    "stars": 1172,
+    "dateAdded": "2026-12-25",
+    "forks": 102,
+    "avatar": "https://avatars.githubusercontent.com/u/87899750?v=4",
+    "author": "Riteshp2001"
+  },
+  {
+    "slug": "everestpipkin-image-scrubber",
+    "name": "everestpipkin/image-scrubber",
+    "description": "A friendly browser-based tool for anonymizing photographs taken at protests.",
+    "url": "https://github.com/everestpipkin/image-scrubber",
+    "category": "Security",
+    "tags": [
+      "privacy",
+      "exif",
+      "images"
+    ],
+    "language": "JavaScript",
+    "stars": 1020,
+    "dateAdded": "2026-12-25",
+    "forks": 88,
+    "avatar": "https://avatars.githubusercontent.com/u/11567025?v=4",
+    "author": "everestpipkin"
+  },
+  {
+    "slug": "pyamsoft-tetherfusenet",
+    "name": "pyamsoft/tetherfusenet",
+    "description": "Share an Android device's internet connection with other devices without needing root.",
+    "url": "https://github.com/pyamsoft/tetherfusenet",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "tethering",
+      "proxy"
+    ],
+    "language": "Kotlin",
+    "stars": 990,
+    "dateAdded": "2026-12-25",
+    "forks": 103,
+    "avatar": "https://avatars.githubusercontent.com/u/7267458?v=4",
+    "author": "pyamsoft"
+  },
+  {
+    "slug": "animiruorg-animiru",
+    "name": "animiruorg/Animiru",
+    "description": "An anime-focused video player and library manager.",
+    "url": "https://github.com/animiruorg/Animiru",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "anime",
+      "video-player"
+    ],
+    "language": "Kotlin",
+    "stars": 968,
+    "dateAdded": "2026-12-25",
+    "forks": 46,
+    "avatar": "https://avatars.githubusercontent.com/u/329257780?v=4",
+    "author": "animiruorg"
+  },
+  {
+    "slug": "sujalx77-rustyrar",
+    "name": "Sujalx77/Rustyrar",
+    "description": "A fast, memory-safe, multi-threaded desktop archive manager built with Rust and Tauri.",
+    "url": "https://github.com/Sujalx77/Rustyrar",
+    "category": "Productivity",
+    "tags": [
+      "archive",
+      "rust",
+      "windows"
+    ],
+    "language": "Rust",
+    "stars": 865,
+    "dateAdded": "2026-12-25",
+    "forks": 59,
+    "avatar": "https://avatars.githubusercontent.com/u/345153715?v=4",
+    "author": "Sujalx77"
+  },
+  {
+    "slug": "prem-k-r-materialyounewtab",
+    "name": "prem-k-r/MaterialYouNewTab",
+    "description": "A simple browser new tab page inspired by Google's Material You design.",
+    "url": "https://github.com/prem-k-r/MaterialYouNewTab",
+    "category": "Frontend",
+    "tags": [
+      "new-tab",
+      "browser-extension",
+      "material-you"
+    ],
+    "language": "JavaScript",
+    "stars": 799,
+    "dateAdded": "2026-12-25",
+    "forks": 206,
+    "avatar": "https://avatars.githubusercontent.com/u/60751338?v=4",
+    "author": "prem-k-r"
+  },
+  {
+    "slug": "aarush-io-melo",
+    "name": "aarush-io/melo",
+    "description": "A minimal Android music player for Spotify, YouTube Music and local audio.",
+    "url": "https://github.com/aarush-io/melo",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "music-player",
+      "spotify"
+    ],
+    "language": "Kotlin",
+    "stars": 739,
+    "dateAdded": "2026-12-25",
+    "forks": 49,
+    "avatar": "https://avatars.githubusercontent.com/u/263142836?v=4",
+    "author": "aarush-io"
+  },
+  {
+    "slug": "no-faff-installerclean",
+    "name": "no-faff/InstallerClean",
+    "description": "Reclaims disk space by safely deleting orphaned files from C:\\Windows\\Installer.",
+    "url": "https://github.com/no-faff/InstallerClean",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "disk-cleanup",
+      "utility"
+    ],
+    "language": "C#",
+    "stars": 485,
+    "dateAdded": "2026-12-25",
+    "forks": 19,
+    "avatar": "https://avatars.githubusercontent.com/u/262493685?v=4",
+    "author": "no-faff"
+  },
+  {
+    "slug": "g-stas-volumey",
+    "name": "G-Stas/Volumey",
+    "description": "A volume mixer for Windows with global hotkeys for every app and device.",
+    "url": "https://github.com/G-Stas/Volumey",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "volume-mixer",
+      "audio"
+    ],
+    "language": "C#",
+    "stars": 480,
+    "dateAdded": "2026-12-25",
+    "forks": 39,
+    "avatar": "https://avatars.githubusercontent.com/u/35915435?v=4",
+    "author": "G-Stas"
+  },
+  {
+    "slug": "shspage-illustrator-scripts",
+    "name": "shspage/illustrator-scripts",
+    "description": "A collection of JavaScript scripts for Adobe Illustrator.",
+    "url": "https://github.com/shspage/illustrator-scripts",
+    "category": "Design",
+    "tags": [
+      "illustrator",
+      "adobe",
+      "scripts"
+    ],
+    "language": "JavaScript",
+    "stars": 472,
+    "dateAdded": "2026-12-25",
+    "forks": 64,
+    "avatar": "https://avatars.githubusercontent.com/u/3269510?v=4",
+    "author": "shspage"
+  },
+  {
+    "slug": "seiyafunaokajp-bluecaster",
+    "name": "SeiyaFunaokaJP/BlueCaster",
+    "description": "An audio transmission app for Windows supporting LDAC, LHDC, aptX, LE Audio, AAC and more codecs.",
+    "url": "https://github.com/SeiyaFunaokaJP/BlueCaster",
+    "category": "Open Source",
+    "tags": [
+      "audio",
+      "bluetooth",
+      "windows"
+    ],
+    "language": "Rust",
+    "stars": 419,
+    "dateAdded": "2026-12-25",
+    "forks": 45,
+    "avatar": "https://avatars.githubusercontent.com/u/221153190?v=4",
+    "author": "SeiyaFunaokaJP"
+  },
+  {
+    "slug": "ejalxndr-wallpiper",
+    "name": "ejalxndr/wallpiper",
+    "description": "A translation layer that brings Wallpaper Engine to x86_64 GNU/Linux desktops.",
+    "url": "https://github.com/ejalxndr/wallpiper",
+    "category": "Open Source",
+    "tags": [
+      "wallpaper",
+      "linux",
+      "wine"
+    ],
+    "language": "C",
+    "stars": 335,
+    "dateAdded": "2026-12-25",
+    "forks": 15,
+    "avatar": "https://avatars.githubusercontent.com/u/81448108?v=4",
+    "author": "ejalxndr"
+  },
+  {
+    "slug": "hijam-git-porda-ai",
+    "name": "hijam-git/Porda-AI",
+    "description": "A real-time, on-device AI companion that blurs and covers inappropriate content on screen, built for users who want a modest browsing experience.",
+    "url": "https://github.com/hijam-git/Porda-AI",
+    "category": "AI",
+    "tags": [
+      "privacy",
+      "on-device",
+      "nsfw-filter"
+    ],
+    "language": "Python",
+    "stars": 328,
+    "dateAdded": "2026-12-25",
+    "forks": 66,
+    "avatar": "https://avatars.githubusercontent.com/u/58885029?v=4",
+    "author": "hijam-git"
+  },
+  {
+    "slug": "hyde-project-hyde-gallery",
+    "name": "HyDE-Project/hyde-gallery",
+    "description": "A repository of supported themes for the HyDE desktop environment.",
+    "url": "https://github.com/HyDE-Project/hyde-gallery",
+    "category": "Design",
+    "tags": [
+      "themes",
+      "hyprland",
+      "linux"
+    ],
+    "language": "Python",
+    "stars": 306,
+    "dateAdded": "2026-12-25",
+    "forks": 47,
+    "avatar": "https://avatars.githubusercontent.com/u/181690790?v=4",
+    "author": "HyDE-Project"
+  },
+  {
+    "slug": "shevabam-get-rss-feed-url-extension",
+    "name": "shevabam/get-rss-feed-url-extension",
+    "description": "A browser extension that retrieves the RSS feed URL of any website.",
+    "url": "https://github.com/shevabam/get-rss-feed-url-extension",
+    "category": "Productivity",
+    "tags": [
+      "rss",
+      "browser-extension",
+      "chrome"
+    ],
+    "language": "JavaScript",
+    "stars": 305,
+    "dateAdded": "2026-12-25",
+    "forks": 49,
+    "avatar": "https://avatars.githubusercontent.com/u/1798289?v=4",
+    "author": "shevabam"
+  },
+  {
+    "slug": "boffti-starwire",
+    "name": "boffti/starwire",
+    "description": "A website that lists trending GitHub repositories by category and refreshes every two days.",
+    "url": "https://github.com/boffti/starwire",
+    "category": "Developer Tools",
+    "tags": [
+      "github",
+      "trending",
+      "discovery"
+    ],
+    "language": "JavaScript",
+    "stars": 304,
+    "dateAdded": "2026-12-25",
+    "forks": 16,
+    "avatar": "https://avatars.githubusercontent.com/u/7490577?v=4",
+    "author": "boffti"
+  },
+  {
+    "slug": "adrianogil-awesome-termux",
+    "name": "adrianogil/awesome-termux",
+    "description": "A curated list of awesome things related to Termux.",
+    "url": "https://github.com/adrianogil/awesome-termux",
+    "category": "Learning",
+    "tags": [
+      "termux",
+      "android",
+      "awesome-list"
+    ],
+    "language": null,
+    "stars": 280,
+    "dateAdded": "2026-12-25",
+    "forks": 13,
+    "avatar": "https://avatars.githubusercontent.com/u/514888?v=4",
+    "author": "adrianogil"
+  },
+  {
+    "slug": "kil0bit-kb-kil0bit-system-monitor",
+    "name": "kil0bit-kb/kil0bit-system-monitor",
+    "description": "A low-latency hardware telemetry overlay for Windows showing CPU, RAM, network and GPU stats on the taskbar.",
+    "url": "https://github.com/kil0bit-kb/kil0bit-system-monitor",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "telemetry",
+      "taskbar"
+    ],
+    "language": "C#",
+    "stars": 277,
+    "dateAdded": "2026-12-25",
+    "forks": 17,
+    "avatar": "https://avatars.githubusercontent.com/u/106017926?v=4",
+    "author": "kil0bit-kb"
+  },
+  {
+    "slug": "whyyor-tuimessenger",
+    "name": "whyyor/tuimessenger",
+    "description": "WhatsApp, Telegram, Slack, Instagram, Messenger and Signal in one terminal app using local bridges.",
+    "url": "https://github.com/whyyor/tuimessenger",
+    "category": "CLI",
+    "tags": [
+      "messaging",
+      "terminal",
+      "bridges"
+    ],
+    "language": "Go",
+    "stars": 250,
+    "dateAdded": "2026-12-25",
+    "forks": 15,
+    "avatar": "https://avatars.githubusercontent.com/u/64630224?v=4",
+    "author": "whyyor"
+  },
+  {
+    "slug": "tfg13-lanxchange",
+    "name": "tfg13/LanXchange",
+    "description": "Configuration-free, cross-platform file transfers for your local network.",
+    "url": "https://github.com/tfg13/LanXchange",
+    "category": "Productivity",
+    "tags": [
+      "file-sharing",
+      "lan",
+      "cross-platform"
+    ],
+    "language": "Java",
+    "stars": 245,
+    "dateAdded": "2026-12-25",
+    "forks": 23,
+    "avatar": "https://avatars.githubusercontent.com/u/89582?v=4",
+    "author": "tfg13"
+  },
+  {
+    "slug": "isaacjoel06-qr-snip",
+    "name": "IsaacJoel06/qr-snip",
+    "description": "A fast, privacy-focused browser extension that scans any QR code on screen or in images with zero external network calls.",
+    "url": "https://github.com/IsaacJoel06/qr-snip",
+    "category": "Productivity",
+    "tags": [
+      "qr-code",
+      "browser-extension",
+      "privacy"
+    ],
+    "language": "JavaScript",
+    "stars": 223,
+    "dateAdded": "2026-12-25",
+    "forks": 13,
+    "avatar": "https://avatars.githubusercontent.com/u/253743277?v=4",
+    "author": "IsaacJoel06"
+  },
+  {
+    "slug": "bradtraversy-image-resizer-electron",
+    "name": "bradtraversy/image-resizer-electron",
+    "description": "An Electron desktop app for changing the dimensions of an image.",
+    "url": "https://github.com/bradtraversy/image-resizer-electron",
+    "category": "Productivity",
+    "tags": [
+      "image",
+      "resizer",
+      "electron"
+    ],
+    "language": "CSS",
+    "stars": 172,
+    "dateAdded": "2026-12-25",
+    "forks": 96,
+    "avatar": "https://avatars.githubusercontent.com/u/5550850?v=4",
+    "author": "bradtraversy"
+  },
+  {
+    "slug": "shafin098-pakhi-bhasha",
+    "name": "Shafin098/pakhi-bhasha",
+    "description": "A dynamically typed Bangla programming language written in Rust.",
+    "url": "https://github.com/Shafin098/pakhi-bhasha",
+    "category": "Developer Tools",
+    "tags": [
+      "programming-language",
+      "bangla",
+      "rust"
+    ],
+    "language": "Rust",
+    "stars": 136,
+    "dateAdded": "2026-12-25",
+    "forks": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/29890859?v=4",
+    "author": "Shafin098"
+  },
+  {
+    "slug": "blackholeearth-win10-brightnessslider",
+    "name": "blackholeearth/Win10_BrightnessSlider",
+    "description": "Puts a monitor brightness slider in the Windows taskbar tray for one-click adjustment.",
+    "url": "https://github.com/blackholeearth/Win10_BrightnessSlider",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "brightness",
+      "tray"
+    ],
+    "language": "C#",
+    "stars": 121,
+    "dateAdded": "2026-12-25",
+    "forks": 11,
+    "avatar": "https://avatars.githubusercontent.com/u/7512105?v=4",
+    "author": "blackholeearth"
+  },
+  {
+    "slug": "es-collection-photoshop-scripts",
+    "name": "ES-Collection/Photoshop-Scripts",
+    "description": "A collection of useful Adobe Photoshop scripts.",
+    "url": "https://github.com/ES-Collection/Photoshop-Scripts",
+    "category": "Design",
+    "tags": [
+      "photoshop",
+      "adobe",
+      "scripts"
+    ],
+    "language": "JavaScript",
+    "stars": 106,
+    "dateAdded": "2026-12-25",
+    "forks": 32,
+    "avatar": "https://avatars.githubusercontent.com/u/38392998?v=4",
+    "author": "ES-Collection"
+  },
+  {
+    "slug": "nilesoftshellpro-shell",
+    "name": "NilesoftShellPro/Shell",
+    "description": "A maintained fork of Nilesoft Shell with security and stability fixes, per-user mode and settings app for the Windows Explorer context menu.",
+    "url": "https://github.com/NilesoftShellPro/Shell",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "context-menu",
+      "explorer"
+    ],
+    "language": "C++",
+    "stars": 77,
+    "dateAdded": "2026-12-25",
+    "forks": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/368321406?v=4",
+    "author": "NilesoftShellPro"
+  },
+  {
+    "slug": "sysadmindoc-hushfacebookweb",
+    "name": "SysAdminDoc/HushFacebookWeb",
+    "description": "A userscript that removes ads, suggested posts and Meta AI from Facebook on the web.",
+    "url": "https://github.com/SysAdminDoc/HushFacebookWeb",
+    "category": "Productivity",
+    "tags": [
+      "facebook",
+      "userscript",
+      "privacy"
+    ],
+    "language": "JavaScript",
+    "stars": 75,
+    "dateAdded": "2026-12-25",
+    "forks": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/54586742?v=4",
+    "author": "SysAdminDoc"
+  },
+  {
+    "slug": "unattended-ch-ytdlg",
+    "name": "unattended-ch/ytdlg",
+    "description": "A simple GUI front-end for yt-dlp.",
+    "url": "https://github.com/unattended-ch/ytdlg",
+    "category": "Productivity",
+    "tags": [
+      "yt-dlp",
+      "gui",
+      "downloader"
+    ],
+    "language": null,
+    "stars": 62,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/73441049?v=4",
+    "author": "unattended-ch"
+  },
+  {
+    "slug": "kishormorol-nightaudit",
+    "name": "kishormorol/nightaudit",
+    "description": "An AI tool that runs read-only reviews of your projects overnight and leaves one ranked digest every morning.",
+    "url": "https://github.com/kishormorol/nightaudit",
+    "category": "AI",
+    "tags": [
+      "code-review",
+      "ai-agents",
+      "automation"
+    ],
+    "language": "Python",
+    "stars": 31,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/39528161?v=4",
+    "author": "kishormorol"
+  },
+  {
+    "slug": "tasin-py-live-wpm",
+    "name": "tasin-py/Live-WPM",
+    "description": "A live typing speedometer for Windows that floats over your screen while you type in any app.",
+    "url": "https://github.com/tasin-py/Live-WPM",
+    "category": "Productivity",
+    "tags": [
+      "typing",
+      "windows",
+      "utility"
+    ],
+    "language": "C#",
+    "stars": 14,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/101010074?v=4",
+    "author": "tasin-py"
+  },
+  {
+    "slug": "jubayerprantor-studynexus",
+    "name": "jubayerprantor/StudyNexus",
+    "description": "A local-first desktop study workspace with a focus timer, curriculum roadmaps, offline notes and timetable sync.",
+    "url": "https://github.com/jubayerprantor/StudyNexus",
+    "category": "Productivity",
+    "tags": [
+      "study",
+      "notes",
+      "tauri"
+    ],
+    "language": "Rust",
+    "stars": 14,
+    "dateAdded": "2026-12-25",
+    "forks": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/84613056?v=4",
+    "author": "jubayerprantor"
+  },
+  {
+    "slug": "tasin-py-tasin-shares",
+    "name": "tasin-py/Tasin-Shares",
+    "description": "A Wi-Fi remote for Google TV with screen sharing, app launching and file transfer from any device on your network.",
+    "url": "https://github.com/tasin-py/Tasin-Shares",
+    "category": "Open Source",
+    "tags": [
+      "google-tv",
+      "remote",
+      "file-transfer"
+    ],
+    "language": "Java",
+    "stars": 13,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/101010074?v=4",
+    "author": "tasin-py"
+  },
+  {
+    "slug": "hijam-git-haram-music-remover",
+    "name": "hijam-git/haram-music-remover",
+    "description": "Automatically mutes and removes background music from videos.",
+    "url": "https://github.com/hijam-git/haram-music-remover",
+    "category": "AI",
+    "tags": [
+      "audio",
+      "media",
+      "ai"
+    ],
+    "language": null,
+    "stars": 12,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/58885029?v=4",
+    "author": "hijam-git"
+  },
+  {
+    "slug": "armstain-netlens",
+    "name": "Armstain/NetLens",
+    "description": "Inspect your page's API calls, payloads, responses and headers in a side panel without opening DevTools.",
+    "url": "https://github.com/Armstain/NetLens",
+    "category": "Developer Tools",
+    "tags": [
+      "api",
+      "browser-extension",
+      "devtools"
+    ],
+    "language": "JavaScript",
+    "stars": 12,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/49034254?v=4",
+    "author": "Armstain"
+  },
+  {
+    "slug": "robinmillford-flitnix",
+    "name": "RobinMillford/flitnix",
+    "description": "An offline-first desktop app that transfers full-resolution files between your PC and phone over local Wi-Fi.",
+    "url": "https://github.com/RobinMillford/flitnix",
+    "category": "Productivity",
+    "tags": [
+      "file-transfer",
+      "android",
+      "offline"
+    ],
+    "language": "Go",
+    "stars": 12,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/99179344?v=4",
+    "author": "RobinMillford"
+  },
+  {
+    "slug": "naeembolchhi-annoymenot",
+    "name": "NaeemBolchhi/AnnoyMeNot",
+    "description": "An annoyance filter list for uBlock Origin that cleans up distracting web elements.",
+    "url": "https://github.com/NaeemBolchhi/AnnoyMeNot",
+    "category": "Open Source",
+    "tags": [
+      "ublock",
+      "filter-list",
+      "browsing"
+    ],
+    "language": null,
+    "stars": 10,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/42773187?v=4",
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "mrshadowrifat-gitsync",
+    "name": "MrShadowRIFAT/GitSync",
+    "description": "A small Go tool to sync local workspace folders directly with GitHub.",
+    "url": "https://github.com/MrShadowRIFAT/GitSync",
+    "category": "Developer Tools",
+    "tags": [
+      "git",
+      "sync",
+      "github"
+    ],
+    "language": "Go",
+    "stars": 10,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/91284619?v=4",
+    "author": "MrShadowRIFAT"
+  },
+  {
+    "slug": "ssfshad-inkcast",
+    "name": "ssfshad/inkcast",
+    "description": "Turns an iPad or Android tablet into a wireless drawing tablet for annotating your Windows screen.",
+    "url": "https://github.com/ssfshad/inkcast",
+    "category": "Productivity",
+    "tags": [
+      "screen-annotation",
+      "tablet",
+      "wireless"
+    ],
+    "language": "Python",
+    "stars": 8,
+    "dateAdded": "2026-12-25",
+    "forks": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/137324841?v=4",
+    "author": "ssfshad"
+  },
+  {
+    "slug": "naeembolchhi-better-edge-browser",
+    "name": "NaeemBolchhi/better-edge-browser",
+    "description": "Opinionated policy changes that debloat Microsoft Edge and enable essential add-ons.",
+    "url": "https://github.com/NaeemBolchhi/better-edge-browser",
+    "category": "Productivity",
+    "tags": [
+      "edge",
+      "debloat",
+      "privacy"
+    ],
+    "language": "Python",
+    "stars": 6,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/42773187?v=4",
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "robinmillford-threadvault",
+    "name": "RobinMillford/ThreadVault",
+    "description": "Archives complete ChatGPT conversations locally as PDF, Markdown, offline HTML or JSON without backend servers.",
+    "url": "https://github.com/RobinMillford/ThreadVault",
+    "category": "Productivity",
+    "tags": [
+      "chatgpt",
+      "export",
+      "archive"
+    ],
+    "language": "JavaScript",
+    "stars": 6,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/99179344?v=4",
+    "author": "RobinMillford"
+  },
+  {
+    "slug": "nimda6720-frameprint",
+    "name": "Nimda6720/frameprint",
+    "description": "Turns your Letterboxd and IMDb watch history into an interactive movie analytics dashboard.",
+    "url": "https://github.com/Nimda6720/frameprint",
+    "category": "Open Source",
+    "tags": [
+      "movies",
+      "letterboxd",
+      "analytics"
+    ],
+    "language": "TypeScript",
+    "stars": 5,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/168213205?v=4",
+    "author": "Nimda6720"
+  },
+  {
+    "slug": "srg719-real-time-wc-bremover",
+    "name": "Srg719/Real-Time-WC_bremover",
+    "description": "A real-time AI webcam background remover with auto-calibration and a built-in virtual camera.",
+    "url": "https://github.com/Srg719/Real-Time-WC_bremover",
+    "category": "AI",
+    "tags": [
+      "webcam",
+      "background-removal",
+      "virtual-camera"
+    ],
+    "language": "Python",
+    "stars": 5,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/117675817?v=4",
+    "author": "Srg719"
+  },
+  {
+    "slug": "srg719-repo-to-promo",
+    "name": "Srg719/repo-to-promo",
+    "description": "A Python CLI that turns any GitHub repo or local project into a 19-second launch promo video and README GIF.",
+    "url": "https://github.com/Srg719/repo-to-promo",
+    "category": "Developer Tools",
+    "tags": [
+      "video",
+      "promo",
+      "cli"
+    ],
+    "language": "Python",
+    "stars": 5,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/117675817?v=4",
+    "author": "Srg719"
+  },
+  {
+    "slug": "srg719-voxshield",
+    "name": "Srg719/voxshield",
+    "description": "A lightweight, fail-closed real-time DSP voice and accent anonymizer that runs without a GPU.",
+    "url": "https://github.com/Srg719/voxshield",
+    "category": "AI",
+    "tags": [
+      "voice",
+      "privacy",
+      "audio"
+    ],
+    "language": "Python",
+    "stars": 4,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/117675817?v=4",
+    "author": "Srg719"
+  },
+  {
+    "slug": "naeembolchhi-encrypted-github-sync",
+    "name": "NaeemBolchhi/Encrypted-GitHub-Sync",
+    "description": "Simple batch scripts that automate encrypted GitHub syncs of designated folders.",
+    "url": "https://github.com/NaeemBolchhi/Encrypted-GitHub-Sync",
+    "category": "Automation",
+    "tags": [
+      "backup",
+      "git",
+      "encryption"
+    ],
+    "language": "Batchfile",
+    "stars": 3,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/42773187?v=4",
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "naeembolchhi-youtube-video-speeds-plus-plus",
+    "name": "NaeemBolchhi/youtube-video-speeds-plus-plus",
+    "description": "A browser extension that unlocks extra video playback speeds on YouTube.",
+    "url": "https://github.com/NaeemBolchhi/youtube-video-speeds-plus-plus",
+    "category": "Productivity",
+    "tags": [
+      "youtube",
+      "browser-extension",
+      "speed"
+    ],
+    "language": "TypeScript",
+    "stars": 3,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/42773187?v=4",
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "rafiqulshopon-foleyo",
+    "name": "rafiqulshopon/foleyo",
+    "description": "Turns any folder of downloaded videos into a clean local course player with subtitles, notes and progress tracking.",
+    "url": "https://github.com/rafiqulshopon/foleyo",
+    "category": "Productivity",
+    "tags": [
+      "video-player",
+      "courses",
+      "local"
+    ],
+    "language": "TypeScript",
+    "stars": 3,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/34366718?v=4",
+    "author": "rafiqulshopon"
+  },
+  {
+    "slug": "k3ypissr-kbmk",
+    "name": "k3ypissr/KBMK",
+    "description": "A real-time, on-screen translation tool that translates your words as you type in any app.",
+    "url": "https://github.com/k3ypissr/KBMK",
+    "category": "Productivity",
+    "tags": [
+      "translation",
+      "typing",
+      "overlay"
+    ],
+    "language": "TypeScript",
+    "stars": 2,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/243606365?v=4",
+    "author": "k3ypissr"
+  },
+  {
+    "slug": "bp9889-ajker-khobor-ki",
+    "name": "bp9889/ajker-khobor-ki",
+    "description": "A news site that explains today's news from Bangladesh and the world in simple words, in about 60 seconds per story.",
+    "url": "https://github.com/bp9889/ajker-khobor-ki",
+    "category": "Open Source",
+    "tags": [
+      "news",
+      "bangla",
+      "website"
+    ],
+    "language": "JavaScript",
+    "stars": 2,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/228916683?v=4",
+    "author": "bp9889"
+  },
+  {
+    "slug": "dev-fahim-code-dns-switcher-tool",
+    "name": "dev-fahim-code/DNS_Switcher_Tool",
+    "description": "A small interactive Windows batch script to switch DNS settings to popular public providers and test latency.",
+    "url": "https://github.com/dev-fahim-code/DNS_Switcher_Tool",
+    "category": "Automation",
+    "tags": [
+      "dns",
+      "windows",
+      "batch"
+    ],
+    "language": "PowerShell",
+    "stars": 1,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/92600270?v=4",
+    "author": "dev-fahim-code"
+  },
+  {
+    "slug": "sadbin47-s4dutil",
+    "name": "Sadbin47/s4dutil",
+    "description": "A minimal, interactive shell script installer for Arch Linux with no dependencies.",
+    "url": "https://github.com/Sadbin47/s4dutil",
+    "category": "DevOps",
+    "tags": [
+      "arch-linux",
+      "installer",
+      "shell"
+    ],
+    "language": "Shell",
+    "stars": 0,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/187710621?v=4",
+    "author": "Sadbin47"
   }
 ]
