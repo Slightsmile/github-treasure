@@ -12154,5 +12154,707 @@
     "forks": 0,
     "avatar": "https://avatars.githubusercontent.com/u/86251700?v=4",
     "author": "ArDRaFi"
+  },
+  {
+    "slug": "blueagler-quillbot-helper",
+    "name": "blueagler/QuillBot-Helper",
+    "description": "A premium toolkit for writers offering paraphrasing modes, summaries, synonym intensities and batch edits.",
+    "url": "https://github.com/blueagler/QuillBot-Helper",
+    "category": "Productivity",
+    "tags": [
+      "writing",
+      "paraphrasing",
+      "toolkit"
+    ],
+    "language": "JavaScript",
+    "stars": 966,
+    "dateAdded": "2026-12-25",
+    "forks": 148,
+    "avatar": "https://avatars.githubusercontent.com/u/61572188?v=4",
+    "author": "blueagler"
+  },
+  {
+    "slug": "master131-blockthespot",
+    "name": "master131/BlockTheSpot",
+    "description": "A tool that blocks video, audio and banner ads in the Spotify desktop client (superseded by SpotX).",
+    "url": "https://github.com/master131/BlockTheSpot",
+    "category": "Open Source",
+    "tags": [
+      "spotify",
+      "adblock",
+      "windows"
+    ],
+    "language": "C",
+    "stars": 1360,
+    "dateAdded": "2026-12-25",
+    "forks": 947,
+    "avatar": "https://avatars.githubusercontent.com/u/1592009?v=4",
+    "author": "master131"
+  },
+  {
+    "slug": "jetkai-proxy-list",
+    "name": "jetkai/proxy-list",
+    "description": "An automatically updated list of free SOCKS4, SOCKS5, HTTP and HTTPS proxies in JSON, TXT, CSV, XML and YAML.",
+    "url": "https://github.com/jetkai/proxy-list",
+    "category": "Developer Tools",
+    "tags": [
+      "proxy-list",
+      "networking",
+      "automation"
+    ],
+    "language": null,
+    "stars": 654,
+    "dateAdded": "2026-12-25",
+    "forks": 150,
+    "avatar": "https://avatars.githubusercontent.com/u/26250917?v=4",
+    "author": "jetkai"
+  },
+  {
+    "slug": "linvo-io-linvo-scraper",
+    "name": "linvo-io/linvo-scraper",
+    "description": "A LinkedIn automation and scraping bot with every scraping feature, used by Linvo.io in 2022.",
+    "url": "https://github.com/linvo-io/linvo-scraper",
+    "category": "Automation",
+    "tags": [
+      "linkedin",
+      "scraping",
+      "automation"
+    ],
+    "language": "TypeScript",
+    "stars": 631,
+    "dateAdded": "2026-12-25",
+    "forks": 71,
+    "avatar": "https://avatars.githubusercontent.com/u/75614915?v=4",
+    "author": "linvo-io"
+  },
+  {
+    "slug": "gchenfc-sci-hub-now",
+    "name": "gchenfc/sci-hub-now",
+    "description": "A browser bookmarklet and extension that provides one-click access to academic papers via Sci-Hub.",
+    "url": "https://github.com/gchenfc/sci-hub-now",
+    "category": "Learning",
+    "tags": [
+      "academic",
+      "papers",
+      "browser-extension"
+    ],
+    "language": "JavaScript",
+    "stars": 629,
+    "dateAdded": "2026-12-25",
+    "forks": 64,
+    "avatar": "https://avatars.githubusercontent.com/u/25356161?v=4",
+    "author": "gchenfc"
+  },
+  {
+    "slug": "gayolgate-gayolgate",
+    "name": "gayolGate/gayolGate",
+    "description": "A repository containing information about the owner's GitHub profile.",
+    "url": "https://github.com/gayolGate/gayolGate",
+    "category": "Developer Tools",
+    "tags": [
+      "profile",
+      "readme",
+      "github"
+    ],
+    "language": null,
+    "stars": 305,
+    "dateAdded": "2026-12-25",
+    "forks": 112,
+    "avatar": "https://avatars.githubusercontent.com/u/101584172?v=4",
+    "author": "gayolGate"
+  },
+  {
+    "slug": "wzykubek-foss-stuff",
+    "name": "wzykubek/FOSS_Stuff",
+    "description": "A curated collection of free, open-source and privacy-focused applications and services.",
+    "url": "https://github.com/wzykubek/FOSS_Stuff",
+    "category": "Learning",
+    "tags": [
+      "foss",
+      "privacy",
+      "awesome-list"
+    ],
+    "language": null,
+    "stars": 108,
+    "dateAdded": "2026-12-25",
+    "forks": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/37913333?v=4",
+    "author": "wzykubek"
+  },
+  {
+    "slug": "virenbar-gdpicontrol",
+    "name": "Virenbar/GDPIControl",
+    "description": "A GUI front-end for GoodbyeDPI, a tool for bypassing deep packet inspection.",
+    "url": "https://github.com/Virenbar/GDPIControl",
+    "category": "Security",
+    "tags": [
+      "goodbyedpi",
+      "dpi",
+      "windows"
+    ],
+    "language": "C#",
+    "stars": 67,
+    "dateAdded": "2026-12-25",
+    "forks": 5,
+    "avatar": "https://avatars.githubusercontent.com/u/10138491?v=4",
+    "author": "Virenbar"
+  },
+  {
+    "slug": "prevanced-prevanced-manager",
+    "name": "prevanced/prevanced-manager",
+    "description": "An Android app to download and install the latest releases of ReVanced APKs.",
+    "url": "https://github.com/prevanced/prevanced-manager",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "revanced",
+      "app-manager"
+    ],
+    "language": "TypeScript",
+    "stars": 67,
+    "dateAdded": "2026-12-25",
+    "forks": 6,
+    "avatar": "https://avatars.githubusercontent.com/u/158532827?v=4",
+    "author": "prevanced"
+  },
+  {
+    "slug": "tawsifxd-tiktok-bot",
+    "name": "TawsifXD/Tiktok_Bot",
+    "description": "A bot that sends likes, followers, shares and views to TikTok posts using requests, without Selenium.",
+    "url": "https://github.com/TawsifXD/Tiktok_Bot",
+    "category": "Automation",
+    "tags": [
+      "tiktok",
+      "engagement",
+      "bot"
+    ],
+    "language": "Python",
+    "stars": 53,
+    "dateAdded": "2026-12-25",
+    "forks": 20,
+    "avatar": "https://avatars.githubusercontent.com/u/55915722?v=4",
+    "author": "TawsifXD"
+  },
+  {
+    "slug": "slightsmile-github-treasure",
+    "name": "Slightsmile/github-treasure",
+    "description": "A searchable directory of open-source gems shared across the forum discussions.",
+    "url": "https://github.com/Slightsmile/github-treasure",
+    "category": "Open Source",
+    "tags": [
+      "directory",
+      "github",
+      "nextjs"
+    ],
+    "language": "TypeScript",
+    "stars": 19,
+    "dateAdded": "2026-12-25",
+    "forks": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/82410098?v=4",
+    "author": "Slightsmile"
+  },
+  {
+    "slug": "naeembolchhi-bengali-web-fonts",
+    "name": "NaeemBolchhi/Bengali-Web-Fonts",
+    "description": "A collection of Bengali web fonts for use on websites.",
+    "url": "https://github.com/NaeemBolchhi/Bengali-Web-Fonts",
+    "category": "Design",
+    "tags": [
+      "fonts",
+      "bangla",
+      "web"
+    ],
+    "language": "CSS",
+    "stars": 14,
+    "dateAdded": "2026-12-25",
+    "forks": 3,
+    "avatar": "https://avatars.githubusercontent.com/u/42773187?v=4",
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "piratezparty-awesome-free-software",
+    "name": "Piratezparty/awesome-free-software",
+    "description": "A curated list of free as in freedom software.",
+    "url": "https://github.com/Piratezparty/awesome-free-software",
+    "category": "Learning",
+    "tags": [
+      "free-software",
+      "awesome-list",
+      "foss"
+    ],
+    "language": null,
+    "stars": 14,
+    "dateAdded": "2026-12-25",
+    "forks": 2,
+    "avatar": "https://avatars.githubusercontent.com/u/93070660?v=4",
+    "author": "Piratezparty"
+  },
+  {
+    "slug": "piratezparty-awesome-privacy",
+    "name": "Piratezparty/awesome-privacy",
+    "description": "A curated list of services and alternatives that respect your privacy.",
+    "url": "https://github.com/Piratezparty/awesome-privacy",
+    "category": "Learning",
+    "tags": [
+      "privacy",
+      "awesome-list",
+      "security"
+    ],
+    "language": null,
+    "stars": 11,
+    "dateAdded": "2026-12-25",
+    "forks": 0,
+    "avatar": "https://avatars.githubusercontent.com/u/93070660?v=4",
+    "author": "Piratezparty"
+  },
+  {
+    "slug": "naeembolchhi-shell-things",
+    "name": "NaeemBolchhi/shell-things",
+    "description": "Custom menus and commands for Nilesoft Shell.",
+    "url": "https://github.com/NaeemBolchhi/shell-things",
+    "category": "Productivity",
+    "tags": [
+      "nilesoft",
+      "context-menu",
+      "windows"
+    ],
+    "language": "NWScript",
+    "stars": 2,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/42773187?v=4",
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "naeembolchhi-get-office-365",
+    "name": "NaeemBolchhi/Get-Office-365",
+    "description": "A PowerShell script that automates getting Office 365 running on Windows 10/11.",
+    "url": "https://github.com/NaeemBolchhi/Get-Office-365",
+    "category": "Productivity",
+    "tags": [
+      "office",
+      "windows",
+      "script"
+    ],
+    "language": "Batchfile",
+    "stars": 31,
+    "dateAdded": "2026-12-25",
+    "forks": 5,
+    "avatar": "https://avatars.githubusercontent.com/u/42773187?v=4",
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "strykey-orbshacker",
+    "name": "strykey/orbshacker",
+    "description": "A Windows tool that launches renamed executables in the background so Discord's quest detection believes the required games are running.",
+    "url": "https://github.com/strykey/orbshacker",
+    "category": "Productivity",
+    "tags": [
+      "discord",
+      "windows",
+      "tool"
+    ],
+    "language": "Python",
+    "stars": 328,
+    "dateAdded": "2026-12-25",
+    "forks": 57,
+    "avatar": "https://avatars.githubusercontent.com/u/84995101?v=4",
+    "author": "strykey"
+  },
+  {
+    "slug": "iamashrafee-rarpassword-cracker",
+    "name": "IamAshrafee/RarPassword_Cracker",
+    "description": "A GUI tool for recovering lost or forgotten RAR archive passwords.",
+    "url": "https://github.com/IamAshrafee/RarPassword_Cracker",
+    "category": "Security",
+    "tags": [
+      "rar",
+      "password",
+      "recovery"
+    ],
+    "language": "TeX",
+    "stars": 44,
+    "dateAdded": "2026-12-25",
+    "forks": 4,
+    "avatar": "https://avatars.githubusercontent.com/u/174789724?v=4",
+    "author": "IamAshrafee"
+  },
+  {
+    "slug": "carrotrub-fit-launcher",
+    "name": "CarrotRub/Fit-Launcher",
+    "description": "A Tauri-based launcher that automatically downloads and installs FitGirl repacks.",
+    "url": "https://github.com/CarrotRub/Fit-Launcher",
+    "category": "Open Source",
+    "tags": [
+      "gaming",
+      "launcher",
+      "downloader"
+    ],
+    "language": "TypeScript",
+    "stars": 1469,
+    "dateAdded": "2026-12-25",
+    "forks": 66,
+    "avatar": "https://avatars.githubusercontent.com/u/95135114?v=4",
+    "author": "CarrotRub"
+  },
+  {
+    "slug": "deaksoftware-synergy-binaries",
+    "name": "DEAKSoftware/Synergy-Binaries",
+    "description": "A utility that downloads the latest stable Synergy binaries.",
+    "url": "https://github.com/DEAKSoftware/Synergy-Binaries",
+    "category": "Productivity",
+    "tags": [
+      "synergy",
+      "kvm",
+      "binaries"
+    ],
+    "language": "Python",
+    "stars": 1366,
+    "dateAdded": "2026-12-25",
+    "forks": 117,
+    "avatar": "https://avatars.githubusercontent.com/u/35438336?v=4",
+    "author": "DEAKSoftware"
+  },
+  {
+    "slug": "debauchee-barrier",
+    "name": "debauchee/barrier",
+    "description": "Open-source KVM software for sharing one keyboard and mouse across multiple computers.",
+    "url": "https://github.com/debauchee/barrier",
+    "category": "Productivity",
+    "tags": [
+      "kvm",
+      "input-sharing",
+      "cross-platform"
+    ],
+    "language": "C",
+    "stars": 30972,
+    "dateAdded": "2026-12-25",
+    "forks": 1633,
+    "avatar": "https://avatars.githubusercontent.com/u/35818844?v=4",
+    "author": "debauchee"
+  },
+  {
+    "slug": "std-microblock-nilesoft-shell",
+    "name": "std-microblock/nilesoft-shell",
+    "description": "A fork of the Nilesoft Shell context menu manager.",
+    "url": "https://github.com/std-microblock/nilesoft-shell",
+    "category": "Productivity",
+    "tags": [
+      "windows",
+      "context-menu",
+      "explorer"
+    ],
+    "language": "C++",
+    "stars": 141,
+    "dateAdded": "2026-12-25",
+    "forks": 9,
+    "avatar": "https://avatars.githubusercontent.com/u/66859419?v=4",
+    "author": "std-microblock"
+  },
+  {
+    "slug": "futo-org-grayjay-desktop",
+    "name": "futo-org/Grayjay.Desktop",
+    "description": "The Grayjay desktop app, a frontend for streaming services, kept as a read-only mirror for issue tracking.",
+    "url": "https://github.com/futo-org/Grayjay.Desktop",
+    "category": "Open Source",
+    "tags": [
+      "streaming",
+      "video",
+      "desktop"
+    ],
+    "language": "C#",
+    "stars": 917,
+    "dateAdded": "2026-12-25",
+    "forks": 72,
+    "avatar": "https://avatars.githubusercontent.com/u/129423434?v=4",
+    "author": "futo-org"
+  },
+  {
+    "slug": "h4h13-paisa-app",
+    "name": "h4h13/paisa-app",
+    "description": "Issue and release tracker for the Paisa personal expense tracker app.",
+    "url": "https://github.com/h4h13/paisa-app",
+    "category": "Productivity",
+    "tags": [
+      "expense-tracker",
+      "finance",
+      "android"
+    ],
+    "language": null,
+    "stars": 151,
+    "dateAdded": "2026-12-25",
+    "forks": 29,
+    "avatar": "https://avatars.githubusercontent.com/u/2574895?v=4",
+    "author": "h4h13"
+  },
+  {
+    "slug": "fastaddons-scrollanywhere",
+    "name": "fastaddons/ScrollAnywhere",
+    "description": "The issue tracker and documentation repository for the ScrollAnywhere browser add-on.",
+    "url": "https://github.com/fastaddons/ScrollAnywhere",
+    "category": "Productivity",
+    "tags": [
+      "firefox",
+      "scrolling",
+      "add-on"
+    ],
+    "language": null,
+    "stars": 39,
+    "dateAdded": "2026-12-25",
+    "forks": 1,
+    "avatar": "https://avatars.githubusercontent.com/u/55486931?v=4",
+    "author": "fastaddons"
+  },
+  {
+    "slug": "0xarchit-terabox-downloader",
+    "name": "0xarchit/Terabox-Downloader",
+    "description": "A tool for obtaining fast download links from TeraBox shared links.",
+    "url": "https://github.com/0xarchit/Terabox-Downloader",
+    "category": "Productivity",
+    "tags": [
+      "download-manager",
+      "terabox",
+      "browser"
+    ],
+    "language": "TypeScript",
+    "stars": 96,
+    "dateAdded": "2026-12-25",
+    "forks": 25,
+    "avatar": "https://avatars.githubusercontent.com/u/179618788?v=4",
+    "author": "0xarchit"
+  },
+  {
+    "slug": "polotno-project-polotno-studio",
+    "name": "polotno-project/polotno-studio",
+    "description": "A free online design editor, positioned as an open-source alternative to Canva.",
+    "url": "https://github.com/polotno-project/polotno-studio",
+    "category": "Design",
+    "tags": [
+      "design-editor",
+      "canvas",
+      "web"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "polotno-project"
+  },
+  {
+    "slug": "naeembolchhi-idm-activator",
+    "name": "NaeemBolchhi/IDM-Activator",
+    "description": "A script for activating Internet Download Manager.",
+    "url": "https://github.com/NaeemBolchhi/IDM-Activator",
+    "category": "Productivity",
+    "tags": [
+      "internet-download-manager",
+      "windows",
+      "script"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "dvorakdwarf-infinite-storage-glitch",
+    "name": "DvorakDwarf/Infinite-Storage-Glitch",
+    "description": "Converts files into glitch videos and uploads them to YouTube to store them indefinitely.",
+    "url": "https://github.com/DvorakDwarf/Infinite-Storage-Glitch",
+    "category": "Developer Tools",
+    "tags": [
+      "youtube",
+      "storage",
+      "glitch"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "DvorakDwarf"
+  },
+  {
+    "slug": "saikou-app-saikou",
+    "name": "saikou-app/saikou",
+    "description": "An anime streaming and manga reading app for Android.",
+    "url": "https://github.com/saikou-app/saikou",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "anime",
+      "manga"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "saikou-app"
+  },
+  {
+    "slug": "linuxcafefederation-awesome-android",
+    "name": "LinuxCafeFederation/awesome-android",
+    "description": "A curated list of awesome Android resources and open-source software.",
+    "url": "https://github.com/LinuxCafeFederation/awesome-android",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "foss",
+      "awesome-list"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "LinuxCafeFederation"
+  },
+  {
+    "slug": "linuxcafefederation-awesome-alternatives",
+    "name": "LinuxCafeFederation/awesome-alternatives",
+    "description": "A curated list of open-source alternatives to popular proprietary software.",
+    "url": "https://github.com/LinuxCafeFederation/awesome-alternatives",
+    "category": "Learning",
+    "tags": [
+      "alternatives",
+      "awesome-list",
+      "foss"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "LinuxCafeFederation"
+  },
+  {
+    "slug": "hexated-extensions-hexated",
+    "name": "hexated/extensions-hexated",
+    "description": "Cloudstream extensions repository providing additional media sources.",
+    "url": "https://github.com/hexated/extensions-hexated",
+    "category": "Mobile",
+    "tags": [
+      "cloudstream",
+      "extensions",
+      "streaming"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "hexated"
+  },
+  {
+    "slug": "naeembolchhi-idm-startup-trial-reset",
+    "name": "NaeemBolchhi/IDM-Startup-Trial-Reset",
+    "description": "A fork of the IDM Activation Script that resets IDM's trial period via a PowerShell one-liner.",
+    "url": "https://github.com/NaeemBolchhi/IDM-Startup-Trial-Reset",
+    "category": "Productivity",
+    "tags": [
+      "internet-download-manager",
+      "trial-reset",
+      "windows"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "NaeemBolchhi"
+  },
+  {
+    "slug": "awesome-windows-awesome",
+    "name": "Awesome-Windows/Awesome",
+    "description": "An index of useful programs for Windows.",
+    "url": "https://github.com/Awesome-Windows/Awesome",
+    "category": "Learning",
+    "tags": [
+      "windows",
+      "awesome-list",
+      "software"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "Awesome-Windows"
+  },
+  {
+    "slug": "nadimkobeissi-mkbsd",
+    "name": "nadimkobeissi/mkbsd",
+    "description": "Downloads all the wallpapers from MKBHD's Panels app.",
+    "url": "https://github.com/nadimkobeissi/mkbsd",
+    "category": "Design",
+    "tags": [
+      "wallpapers",
+      "mkbhd",
+      "scraper"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "nadimkobeissi"
+  },
+  {
+    "slug": "runixe786-md3-windows",
+    "name": "Runixe786/MD3-Windows",
+    "description": "A Rainmeter skin providing Material You widgets for the Windows desktop.",
+    "url": "https://github.com/Runixe786/MD3-Windows",
+    "category": "Design",
+    "tags": [
+      "rainmeter",
+      "material-you",
+      "windows"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "Runixe786"
+  },
+  {
+    "slug": "hiaaryan-wora",
+    "name": "hiaaryan/wora",
+    "description": "An open-source music player for Android.",
+    "url": "https://github.com/hiaaryan/wora",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "music-player",
+      "flutter"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "hiaaryan"
+  },
+  {
+    "slug": "infinite-null-melody",
+    "name": "Infinite-Null/Melody",
+    "description": "Melody, an open-source Android music player.",
+    "url": "https://github.com/Infinite-Null/Melody",
+    "category": "Mobile",
+    "tags": [
+      "android",
+      "music-player",
+      "music"
+    ],
+    "language": null,
+    "stars": null,
+    "dateAdded": "2026-12-25",
+    "forks": null,
+    "avatar": null,
+    "author": "Infinite-Null"
   }
 ]
